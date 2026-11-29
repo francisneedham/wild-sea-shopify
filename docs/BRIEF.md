@@ -57,6 +57,12 @@ Implementation sequence and content model recommendations: [MIGRATION-PLAN.md](M
 
 ## Scope changes
 
+- 2026-11-08: User requested restoring original Why us and Mission content on About, then moving closed destination labels prominently onto listing photos. Both implemented; see ABOUT-003 / DEST-002.
+
+- 2026-11-08: User requested article photo runs of 3+ as fixed-height, infinite-loop Embla strips; clarified drag/swipe only and full bleed. Then requested a content comparison of local About against the legacy export in `data/`. About restoration is not requested in this session.
+
+- 2026-11-08: User requested native Shopify import of legacy news from `data/legacy_website/`, missing-body legacy links for review, News navigation, listing and article-detail layouts matching parent reference. Twenty full articles imported; fifteen linked bodies absent. User explicitly stopped implementation and requested handoff. See NEWS-001/NEWS-002 and latest HANDOFF for remaining checks.
+
 - 2026-10-25: Initial confirmed scope is project tracking only. Future scope changes must cite the user request or other approval evidence and link affected TODO items.
 - 2026-10-25: User expanded scope to the Wild Sea Expeditions Shopify migration and requested an architecture proposal before setup. English-first launch confirmed; destination templates and content modeling are under discussion. See SCOPE-001 and ARCH-001.
 - 2026-10-25: User replied “ok” to proceed with setup, then explicitly took ownership of frontend checks. Agent validation covers static checks/build; visual and Theme Editor QA belong to the user.
@@ -67,4 +73,9 @@ Implementation sequence and content model recommendations: [MIGRATION-PLAN.md](M
 - 2026-10-25: User created the `destinations` metaobject and requested the listing and Socotra detail. Store definition extended for listing image, region, technique; Socotra entry and Destinations Page created. Each new destination requires a dedicated template assignment.
 - 2026-10-25: User requested entries from the legacy expeditions index and specified destination status choices: `available`, `last slots`, `closed`. All seven entries are created; closed Sudan expeditions remain visible as published entries. See [DESTINATIONS.md](DESTINATIONS.md).
 - 2026-10-25: User requested structured product specs to support storefront filtering: rod length, PE, casting range, drag and origin; lure length and actual lure weight. Variant size semantics vary by product. Use typed product/variant metafields for independently filterable values; review incomplete legacy descriptions before rewriting them. See [PRODUCT-CONTENT-MODEL.md](PRODUCT-CONTENT-MODEL.md).
+- 2026-10-25: User chose three variant-level rod filters: maximum drag, supported PE ratings, and exact text casting weight. Removed matching product-level fields and redundant variant numeric casting endpoints after live verification. PE endpoints remain on variants for PDP display. Search & Discovery filter selection and frontend QA remain open. See [PRODUCT-CONTENT-MODEL.md](PRODUCT-CONTENT-MODEL.md).
 - 2026-10-25: User requested Color grouping and swatches for Search & Discovery. Merchant chose one `Pattern / Natural` family for named or mixed lure patterns. Preserve original option labels and use a variant-level color-family reference for filter values. See [COLOR-GROUPING.md](COLOR-GROUPING.md).
+- 2026-10-25: User asked to align header, footer and pre-footer with the legacy theme, add Lenis and reveal animations (then GSAP clip reveals as in anonima-fe), avoid small type, and make the home hero 1:1. User then asked the agent to check the site in Chrome. See HEADER-001, FOOTER-001, MOTION-001, TYPE-001.
+- 2026-10-25: User requested legacy-like listing and product pages: square cover cards, numbered pagination (no load more), sort select, range sliders for price/length/weight, Embla carousels, accordion blocks, correctly sized images. See PLP-001, PDP-001.
+- 2026-10-25: User requested the Socotra destination page fully matching the original layout, including section parameters and data entry. Destination metaobject gained `booking_url` and `brochure_url`. See DEST-001.
+- 2026-10-25: User requested an About page at `/pages/about`, editable only in the Theme Editor, with content from wildseaexpedition.com/en/about and the Squarespace export in `legacy_data/`: hero slideshow with slow zoom, team bios in a modal (not separate pages), partner logos. See ABOUT-001.

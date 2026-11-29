@@ -1,0 +1,23 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": {
+        "id": "gid://shopify/Article/635027456113",
+        "handle": "djibouti-spring-season-start",
+        "title": "Djibouti Spring Season – Start."
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

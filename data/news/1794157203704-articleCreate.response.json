@@ -1,0 +1,23 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": {
+        "id": "gid://shopify/Article/635027128433",
+        "handle": "samha-premium-trip-a-week-of-fishing-variety-sailfish-and-giant-trevally",
+        "title": "Samha Premium Trip: A Week of Fishing Variety, Sailfish and Giant Trevally"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

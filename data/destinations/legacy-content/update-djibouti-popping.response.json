@@ -1,0 +1,71 @@
+{
+  "data": {
+    "metaobjectUpdate": {
+      "metaobject": {
+        "handle": "djibouti-popping",
+        "fields": [
+          {
+            "key": "title",
+            "value": "Djibouti"
+          },
+          {
+            "key": "caption",
+            "value": "Fish strong currents where the Red Sea meets the Gulf of Aden. Explore GT popping, jigging and shore fishing around Djibouti’s remote islands and reefs."
+          },
+          {
+            "key": "season",
+            "value": "Apr–May / Oct–Nov"
+          },
+          {
+            "key": "fishing_days",
+            "value": "8 full fishing days"
+          },
+          {
+            "key": "on_the_water",
+            "value": "Liveaboard & shore fishing"
+          },
+          {
+            "key": "target_species",
+            "value": "Giant trevally"
+          },
+          {
+            "key": "listing_image",
+            "value": "gid://shopify/MediaImage/46288939384945"
+          },
+          {
+            "key": "region",
+            "value": "Djibouti · Gulf of Aden"
+          },
+          {
+            "key": "technique",
+            "value": "Popping & jigging"
+          },
+          {
+            "key": "status",
+            "value": "available"
+          },
+          {
+            "key": "booking_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Djibouti%20fishing%20trip%20enquiry"
+          },
+          {
+            "key": "brochure_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Djibouti%20brochure%20request"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": {
+        "id": "gid://shopify/Article/635027357809",
+        "handle": "week-5-in-djibouti-when-the-ocean-goes-quiet",
+        "title": "Week 5 in Djibouti"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

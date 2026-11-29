@@ -1,0 +1,23 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": {
+        "id": "gid://shopify/Article/635027095665",
+        "handle": "djibouti-a-week-of-shore-fishing-amp-explosive-gt-action",
+        "title": "Djibouti: A Week of Shore Fishing & Explosive GT Action"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

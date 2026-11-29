@@ -1,0 +1,1 @@
+query Find($q: String!) { files(first: 100, query: $q) { nodes { id fileStatus ... on MediaImage { image { url } } } } }

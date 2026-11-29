@@ -1,0 +1,100 @@
+{
+  "data": {
+    "fileCreate": {
+      "files": [
+        {
+          "id": "gid://shopify/MediaImage/46521666338929",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666371697",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666404465",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666437233",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666470001",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666502769",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666535537",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666568305",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666601073",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666633841",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666666609",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666699377",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666732145",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666764913",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666797681",
+          "fileStatus": "UPLOADED",
+          "image": null
+        },
+        {
+          "id": "gid://shopify/MediaImage/46521666830449",
+          "fileStatus": "UPLOADED",
+          "image": null
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 21,
+      "actualQueryCost": 21,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1979,
+        "restoreRate": 100
+      }
+    }
+  }
+}

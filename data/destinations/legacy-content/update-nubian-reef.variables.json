@@ -1,0 +1,19 @@
+{
+ "id": "gid://shopify/Metaobject/650324869233",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "season",
+    "value": "March–June"
+   },
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Reef%20-%20register%20interest"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Reef%20brochure%20request"
+   }
+  ]
+ }
+}

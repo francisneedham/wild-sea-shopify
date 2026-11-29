@@ -1,0 +1,71 @@
+{
+  "data": {
+    "metaobjectUpdate": {
+      "metaobject": {
+        "handle": "nubian-flat",
+        "fields": [
+          {
+            "key": "title",
+            "value": "Nubian Flat"
+          },
+          {
+            "key": "caption",
+            "value": "Fly fish Sudan’s remote Red Sea flats for triggerfish, permit, trevally and other reef species. Temporarily closed."
+          },
+          {
+            "key": "season",
+            "value": "March–June / October"
+          },
+          {
+            "key": "fishing_days",
+            "value": "6 full fishing days"
+          },
+          {
+            "key": "on_the_water",
+            "value": "Liveaboard & flats"
+          },
+          {
+            "key": "target_species",
+            "value": "Triggerfish & permit"
+          },
+          {
+            "key": "listing_image",
+            "value": "gid://shopify/MediaImage/46288939548785"
+          },
+          {
+            "key": "region",
+            "value": "Sudan · Red Sea"
+          },
+          {
+            "key": "technique",
+            "value": "Fly fishing"
+          },
+          {
+            "key": "status",
+            "value": "closed"
+          },
+          {
+            "key": "booking_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Flat%20-%20register%20interest"
+          },
+          {
+            "key": "brochure_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Flat%20brochure%20request"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

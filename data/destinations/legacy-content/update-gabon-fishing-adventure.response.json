@@ -1,0 +1,71 @@
+{
+  "data": {
+    "metaobjectUpdate": {
+      "metaobject": {
+        "handle": "gabon-fishing-adventure",
+        "fields": [
+          {
+            "key": "title",
+            "value": "Gabon"
+          },
+          {
+            "key": "caption",
+            "value": "Where rainforest meets ocean, fish the beaches and estuary around Loango National Park for tarpon, threadfin, jacks and other coastal species."
+          },
+          {
+            "key": "season",
+            "value": "October–April"
+          },
+          {
+            "key": "fishing_days",
+            "value": "6 or 8 days"
+          },
+          {
+            "key": "on_the_water",
+            "value": "Beach & estuary"
+          },
+          {
+            "key": "target_species",
+            "value": "Tarpon, threadfin & jacks"
+          },
+          {
+            "key": "listing_image",
+            "value": "gid://shopify/MediaImage/46288939417713"
+          },
+          {
+            "key": "region",
+            "value": "Gabon · Atlantic Ocean"
+          },
+          {
+            "key": "technique",
+            "value": "Beach & estuary casting"
+          },
+          {
+            "key": "status",
+            "value": "available"
+          },
+          {
+            "key": "booking_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Gabon%20fishing%20trip%20enquiry"
+          },
+          {
+            "key": "brochure_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Gabon%20brochure%20request"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

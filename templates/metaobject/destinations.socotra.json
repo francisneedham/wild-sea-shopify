@@ -673,35 +673,27 @@
       "settings": {
         "kicker": "Reports from the island",
         "heading": "Latest news.",
-        "link": "https://www.wildseaexpedition.com/en/news",
+        "link": "shopify://blogs/news",
         "link_label": "All news",
         "color_scheme": "scheme-1"
       },
       "blocks": {
-        "responsible_tourism": {
+        "story-1": {
           "type": "story",
           "settings": {
-            "heading": "Protecting Socotra through responsible tourism",
-            "text": "How responsible travel can support local communities and help conserve Socotra’s remarkable environment.",
-            "published_on": "2026-06-11",
-            "original": "news-0",
-            "link": "https://www.wildseaexpedition.com/en/news/protecting-socotra-through-responsible-tourism-supporting-communities-conserving-nature-and-building-a-sustainable-future"
+            "article": "news/standing-on-the-edge-giant-gts-from-the-rocks-of-socotra"
           }
         },
-        "standing_on_the_edge": {
+        "story-2": {
           "type": "story",
           "settings": {
-            "heading": "Standing on the Edge: Giant GTs from the Rocks of Socotra",
-            "text": "Strong winds changed the plan. Fishing from Socotra’s rocks revealed a new chapter in the search for giant trevally.",
-            "published_on": "2026-06-04",
-            "original": "news-1",
-            "link": "https://www.wildseaexpedition.com/en/news/standing-on-the-edge-giant-gts-from-the-rocks-of-socotra"
+            "article": "news/samha-premium-trip-a-week-of-fishing-variety-sailfish-and-giant-trevally"
           }
         }
       },
       "block_order": [
-        "responsible_tourism",
-        "standing_on_the_edge"
+        "story-1",
+        "story-2"
       ]
     },
     "booking": {

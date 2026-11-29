@@ -3,67 +3,741 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/wildsea-djibouti-08.webp",
+        "image_alt": "An angler holding a giant trevally on the rocks in Djibouti",
         "kicker": "Guided fishing expedition",
         "tagline": "The last frontier.",
-        "intro": "Strong currents, remote islands and powerful GT fishing at the meeting of two seas.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "intro": "Strong currents. Remote islands. Giant trevally.\nEight full fishing days from a liveaboard, with GT from the rocks.",
+        "button_label": "Book your fishing trip",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "Fish strong currents where the Red Sea meets the Gulf of Aden. Explore GT popping, jigging and shore fishing around Djibouti’s remote islands and reefs."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "The fishery",
-            "heading": "Goubet and the islands",
-            "text": "<p>The Strait of Goubet, Mucha and Maskali Islands, and the Seven Brothers feature in the original liveaboard itinerary.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "Fishing approach",
-            "heading": "Popping and jigging",
-            "text": "<p>Target giant trevally with heavy casting tackle. Jigging and lighter fishing expand the options as conditions allow.</p>"
+            "label": "Seasons",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "From the rocks",
-            "heading": "Shore fishing",
-            "text": "<p>The Seven Brothers also offer shore casting for GT and other species. Ask the team about current routes and conditions.</p>"
+            "label": "Trip schedule",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Liveaboard",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Equipment",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "Where the Red Sea meets the Gulf of Aden",
+        "heading": "One of the last\nfrontiers for\nGT hunters.",
+        "text": "<p>Djibouti sits between the Gulf of Aden and the Red Sea. Nutrients, strong currents and pelagic fish moving between the Indian Ocean and the Red Sea make it an exceptional fishery. With no human structures along much of the coast, the sea remains pristine.</p><p>Wildsea was the first operator to offer a liveaboard trip here. The mothership lets us fish the best spots at the best times and change area with the weather and fishing conditions.</p>",
+        "image": "shopify://shop_images/wildsea-djibouti-04.webp",
+        "image_alt": "Powerful tidal currents in the Strait of Goubet",
+        "caption": "The Strait of Goubet: a channel between two seas, with currents like a river.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "Giant trevally as the primary target"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "compass",
+            "text": "Liveaboard that moves with the conditions"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "waves-horizontal",
+            "text": "Popping, jigging, shore & light casting"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Plan my fishing trip",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "Where you’ll fish",
+        "heading": "Three grounds. One liveaboard.",
+        "intro": "The main fishing areas on the liveaboard route: the Strait of Goubet, Mucha and Maskali Islands, and the Seven Brothers.",
+        "strip_label": "Also in these waters",
+        "strip_text": "Sailfish · Mahi mahi · Kingfish · Queenfish · Red snapper · Groupers · Emperors · Barracuda"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "The Strait of Goubet",
+            "kicker": "Currents & pelagics",
+            "text": "<p>A small, very tidal channel between two seas. Big GTs fight in a river of current, alongside huge mahi mahi, kingfish and sailfish. Night popping is a highlight when conditions allow.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "The Seven Brothers",
+            "kicker": "GT from the rocks",
+            "text": "<p>Flat, easy-to-wade rocky coast and one of the best places in the world to target big GT from the shore. Big queenfish on ultra-light tackle too.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Mucha & Maskali",
+            "kicker": "Islands & reef",
+            "text": "<p>Island reefs on the liveaboard route. Light tackle is productive for reef species and pelagics, with mangrove mouths for queenfish, small GT and barracuda.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "Choose your fishing window.",
+        "intro": "Djibouti is fished in spring and autumn. Your guides plan each day around wind, tide and current.",
+        "note": "Windows reflect our recent 2025–2026 seasons. Exact departures are confirmed by our team."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Spring window",
+            "heading": "April — May",
+            "text": "<p>Our recent spring seasons ran weekly trips from early April to late May.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Autumn window",
+            "heading": "October — November",
+            "text": "<p>The autumn season opens in October and runs into November.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Trip schedule",
+        "heading": "Ten days. Eight on the water.",
+        "note": "Trip pricing, confirmed departures and package details are supplied personally. Choose a preferred window in the enquiry form.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "The classic Djibouti trip",
+            "heading": "Liveaboard expedition.",
+            "text": "<p>Eight full days of fishing from the liveaboard, moving between areas during the trip. The boat leaves Djibouti port early on day two.</p>",
+            "specs": "Day 1 | Arrival, hotel night or straight to the boat\nDays 2–9 | 8 full fishing days\nDay 10 | Breakfast & lunch on board, airport transfer\nBase | Liveaboard schooner",
+            "button_label": "Enquire about the liveaboard",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "The ultimate land-based challenge",
+            "heading": "Shore fishing.",
+            "text": "<p>A trip built around landing GT from the rocks. Our head guide opens with a full briefing on technique, positioning, drag settings and safety, then stays with you on the rocks.</p>",
+            "specs": "Focus | Giant trevally from the shore\nGrounds | Seven Brothers rocks\nBriefing | Technique, drag & safety\nPricing | Personal quotation",
+            "dark": true,
+            "button_label": "Ask about shore fishing",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "boats": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your home on the water",
+        "heading": "MSY Elegante.\nA wooden schooner\nfor the long run.",
+        "text": "<p>Elegante is a beautiful wooden double-mast schooner. Generous interior and exterior space make it comfortable at sea and perfect for ending the day at a sheltered mooring.</p><p>Guest cabins have private bathrooms, showers and air conditioning. Italian management and crew bring 25 years of Red Sea experience.</p>",
+        "image": "shopify://shop_images/wildsea-djibouti-16.webp",
+        "image_alt": "The MSY Elegante schooner at anchor off Djibouti",
+        "caption": "The liveaboard follows the weather and the fish.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Boat",
+            "value": "Wooden double-mast schooner"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Length",
+            "value": "25 metres"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Width",
+            "value": "6.5 metres"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Speed",
+            "value": "10 knots cruise"
+          }
+        },
+        "spec-5": {
+          "type": "spec",
+          "settings": {
+            "label": "Cabins",
+            "value": "3 double-bed and 4 twin, each with bathroom"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4",
+        "spec-5"
+      ]
+    },
+    "shore": {
+      "type": "destination-editorial",
+      "settings": {
+        "background": "none",
+        "flush_top": true,
+        "kicker": "Djibouti shore fishing",
+        "heading": "Land a GT\nfrom the rocks.",
+        "text": "<p>Catching a GT from the shore takes the challenge to an entirely new level. It demands skill, endurance and the right preparation to handle these apex predators in their own habitat.</p><p>Years of GT fishing across the Indian Ocean shaped this approach. When a GT smashes your lure, you feel the brute force that makes the species legendary, with our team beside you every step of the way.</p>",
+        "image": "shopify://shop_images/wildsea-djibouti-09.webp",
+        "image_alt": "An angler casting from a wave-washed rock in Djibouti",
+        "caption": "GT from the rocks: the pinnacle of land-based fishing.",
+        "reverse": true
+      },
+      "blocks": {
+        "button-1": {
+          "type": "button",
+          "settings": {
+            "label": "Get the full trip details",
+            "target": "brochure",
+            "style": "text",
+            "icon": "download"
+          }
+        }
+      },
+      "block_order": [
+        "button-1"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "Catches, fishing grounds and life on board from our Djibouti expeditions.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-08.webp",
+            "group": "Catches",
+            "caption": "A giant trevally landed on the rocks.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-03.webp",
+            "group": "Catches",
+            "caption": "GT from the shore, Djibouti style.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-07.webp",
+            "group": "Catches",
+            "caption": "A sailfish brought alongside the boat.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-17.webp",
+            "group": "Catches",
+            "caption": "A heavy GT taken on the popper.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-05.webp",
+            "group": "Catches",
+            "caption": "A Napoleon wrasse from the reef.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-20.webp",
+            "group": "Catches",
+            "caption": "Mahi mahi from the strong currents.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-24.webp",
+            "group": "Catches",
+            "caption": "A red snapper on the boat.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-19.webp",
+            "group": "Catches",
+            "caption": "Night popping can produce big GT.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-13.webp",
+            "group": "Catches",
+            "caption": "A grouper from the shallows.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-12.webp",
+            "group": "From the rocks",
+            "caption": "Releasing a GT among the rocks.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-09.webp",
+            "group": "From the rocks",
+            "caption": "Casting into the surf from the Seven Brothers.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-14.jpg",
+            "group": "From the rocks",
+            "caption": "Another GT from the shore.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-04.webp",
+            "group": "On the water",
+            "caption": "Current boiling through the Strait of Goubet.",
+            "featured": false
+          }
+        },
+        "photo-14": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-28.webp",
+            "group": "On the water",
+            "caption": "One of Djibouti’s remote islands from above.",
+            "featured": false
+          }
+        },
+        "photo-15": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-29.webp",
+            "group": "On the water",
+            "caption": "Sunset session in the shallows.",
+            "featured": false
+          }
+        },
+        "photo-16": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-02.webp",
+            "group": "On the water",
+            "caption": "The volcanic coastline.",
+            "featured": false
+          }
+        },
+        "photo-17": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-16.webp",
+            "group": "Liveaboard",
+            "caption": "The MSY Elegante at anchor.",
+            "featured": false
+          }
+        },
+        "photo-18": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-djibouti-01.webp",
+            "group": "Liveaboard",
+            "caption": "Djibouti’s flag in the rigging.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13",
+        "photo-14",
+        "photo-15",
+        "photo-16",
+        "photo-17",
+        "photo-18"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Built for this kind of fishing.",
+        "intro": "Heavy GT fishing in strong current demands tackle you can trust. Discuss your equipment with our guides before travelling.",
+        "callout_text": "Want help choosing your tackle? Our guides can check your setup and recommend expedition-ready gear.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Heavy & light popping",
+            "heading": "Popping",
+            "specs": "Heavy rod | 100–180 g · PE 8–10\nLight rod | 60–120 g · PE 4–5\nLine & leader | 80–100 lb braid · 150–170 lb leader\nLures | Poppers 70–130 g · stickbaits 15–24 cm"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Fast water, big fish",
+            "heading": "Jigging",
+            "specs": "Medium rod | Around 300 g jigs · PE 4\nHeavy rod | 400–500 g jigs · PE 6\nDepth | Usually 30–50 m in strong current\nJigs | 180–500 g"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "Rocks & mangroves",
+            "heading": "Shore & light tackle",
+            "specs": "Shore GT | Same setup as heavy popping\nLight casting | PE 2 rod · 30–40 lb line\nLures | Small minnows & topwater\nKit | Sport shoes and a light backpack"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "Your personal quotation confirms the final itinerary, price, accommodation and all inclusions before booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "Single-cabin accommodation, full board\nCruise from and back to Djibouti\nAirport transfers\nMineral water, tea, coffee and juice",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "Soft and alcoholic drinks\nVisa\nInternational flights\nTips and personal expenses",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Djibouti?",
+            "answer": "<p>Djibouti is very well connected, with daily flights on Turkish Airlines, Qatar Airways, Ethiopian Airlines and flydubai. On day one you transfer to a hotel or straight to the boat, depending on your flight.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need a visa?",
+            "answer": "<p>Yes. The visa is not included in the trip. Ask our team to confirm current entry rules and passport requirements before you travel.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Is Djibouti safe?",
+            "answer": "<p>Djibouti is considered one of the safest countries in Africa. Its strategic position means international navies patrol the sea. Confirm current travel advice before travelling.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "Is this trip right for my fishing experience?",
+            "answer": "<p>GT popping in strong current is physically demanding and requires strong tackle. Shore fishing adds a briefing and close guide support. Tell us your experience and goals so we can recommend the right trip.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        },
+        "question-6": {
+          "type": "question",
+          "settings": {
+            "question": "How are dates and prices confirmed?",
+            "answer": "<p>Send a booking enquiry with your preferred window. Our team personally confirms departures, space, pricing and terms before anything is booked.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5",
+        "question-6"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Plan your next trip.",
-        "text": "Tell us your preferred window. Our team will confirm current departures and arrangements.",
-        "link_label": "Enquire about Djibouti",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Djibouti%20expedition"
+        "kicker": "Your next fishing story",
+        "heading": "Make Djibouti\nyour next cast.",
+        "text": "Tell us what you want to fish for. We’ll help shape the expedition.",
+        "primary_label": "Book your fishing trip",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "news": {
+      "type": "home-news",
+      "settings": {
+        "kicker": "Reports from the water",
+        "heading": "Latest news.",
+        "link": "shopify://blogs/news",
+        "link_label": "All news",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "story-1": {
+          "type": "story",
+          "settings": {
+            "article": "news/djibouti-a-week-of-shore-fishing-amp-explosive-gt-action"
+          }
+        },
+        "story-2": {
+          "type": "story",
+          "settings": {
+            "article": "news/djibouti-autumn-fishing-report-non-stop-action-in-the-currents"
+          }
+        }
+      },
+      "block_order": [
+        "story-1",
+        "story-2"
+      ]
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Djibouti · GT popping",
+        "summary": "8 fishing days · Liveaboard · Guided expedition",
+        "brochure_label": "Brochure",
+        "book_label": "Book now"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "boats",
+    "shore",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "news",
+    "booking"
   ]
 }

@@ -1,0 +1,116 @@
+{
+  "data": {
+    "fileCreate": {
+      "files": [
+        {
+          "id": "gid://shopify/MediaImage/46523303821425",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303854193",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303886961",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303919729",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303952497",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303985265",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304018033",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304050801",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304083569",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304116337",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304149105",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304181873",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304214641",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304247409",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304280177",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304312945",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304345713",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304378481",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304411249",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304444017",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304476785",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304509553",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304542321",
+          "fileStatus": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523304575089",
+          "fileStatus": "UPLOADED"
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 20,
+      "actualQueryCost": 20,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1980,
+        "restoreRate": 100
+      }
+    }
+  }
+}

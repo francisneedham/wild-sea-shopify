@@ -72,3 +72,7 @@ Checked 2026-10-25:
 Senior review confirmed the section approach and required native newsletter feedback, optional privacy linking, canonical resource links, and no legacy fallback when a selected blog is empty. Those requirements are implemented. No JS/dependencies or new `data-js` hooks were added.
 
 User QA: mobile layouts, section ordering/reload, scheme selection, image override/alt text, link replacement, selected collections, selected/empty blogs, article selection, and actual newsletter errors/success. Browser and frontend checks were not performed by the agent.
+
+## Update 2026-10-25
+
+The hero now uses the legacy theme copy and layout 1:1 ("Beyond the ordinary." with sand accent, location line, film modal, muted YouTube background video, manifesto strip with 2012 / 07 figures); the previous hero copy came from the production site. Newsletter and values moved to the footer group (see top of this file).

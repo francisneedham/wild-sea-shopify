@@ -1,0 +1,15 @@
+query Menus($after: String) {
+  menus(first: 100, after: $after) {
+    nodes {
+      id title handle
+      items {
+        id title type url resourceId tags
+        items {
+          id title type url resourceId tags
+          items { id title type url resourceId tags }
+        }
+      }
+    }
+    pageInfo { hasNextPage endCursor }
+  }
+}

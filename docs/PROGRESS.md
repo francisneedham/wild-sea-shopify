@@ -2,6 +2,12 @@
 
 Append entries per work session. Record task IDs, changes, checks/results, and remaining issues. This log starts on 2026-10-25; earlier work has not been audited.
 
+## 2026-10-26 — DOC-001: reconcile rod-filter documentation
+
+- Updated BRIEF, TODO, HANDOFF, DECISIONS, and PRODUCT-CONTENT-MODEL to match verified post-cleanup Shopify state: six PRODUCT and ten PRODUCTVARIANT `specs` definitions, three shopper-facing rod variant filters, PE endpoints retained for PDP, numeric casting endpoints removed.
+- Marked the original product-owned rod spec decision superseded; preserved dated migration/audit entries as history. Replaced stale handoff steps that said PDP specs still needed rendering. Search & Discovery selection and user frontend QA remain open.
+- Checked all local docs links and whitespace: no failures. `bun run typecheck`, `bun run build`, and `bun run theme-check` passed; Theme Check reported one RemoteAsset warning. Repository build refreshed generated assets and `snippets/vite-tag.liquid`; no commit or push.
+
 ## 2026-10-25 — CAST-FILTER-001: obsolete metafield cleanup
 
 - Scanned all 336 store variants. Only rods used `rod_cast_min_g` (25 values) or `rod_cast_max_g` (29 values); every populated numeric interval matched its `rod_casting_weight` text label. Saved full pre-delete readback in [`data/catalog/pe-filter/`](../data/catalog/pe-filter/).
@@ -234,3 +240,37 @@ Append entries per work session. Record task IDs, changes, checks/results, and r
 - Statement band fixed: `.page-quote span` (meant for the caption) also hit the spans created by the title reveal, shrinking the quote to 12px. Caption now has its own class; typography reworked (larger, tighter, balanced, ruled caption). Same latent bug prevented on hero accent words via `span:not(.reveal-break)`.
 - Validation: typecheck pass; Theme Check zero errors (18 known warnings). Chrome desktop: 6 slides advance every 6 s, modal opens with 3 paragraphs and closes, statement at ~106px, logos visible on dark tiles.
 - Per user: About hero slideshow has no parallax; the active slide zooms slowly and constantly (1 → 1.1 over interval + 2 s, linear) and crossfades to the next. Zoom is a JS-added `is-zoom` class one frame after activation (the first slide is already active in the HTML); a leaving slide keeps its scale until faded out. Reduced motion: no zoom. Single-image page heroes keep parallax.
+
+
+## 2026-11-08 — NEWS-001 / NEWS-002: import, navigation, layouts; stopped
+
+- Imported and independently verified 20 native News articles and 416 Shopify-hosted photos. Source dates, authors, tags, summaries, covers and body content preserved. Importer/evidence in `scripts/import_news.ts` and `data/news/`. Fifteen linked article bodies absent; legacy review checklist in `data/news/missing-bodies.md`.
+- Updated live Main menu News from Contact to News blog. Full readback confirms no other menu changes. Header/mobile/footer fallback URLs now native.
+- Styled listing against parent reference. Chrome: 12 cards page 1, eight page 2, four on Socotra tag route; desktop/mobile geometry and News links pass. Destination filter chips remain missing.
+- Wrote article layout preserving body/photos/credits and comments. Article Chrome check failed before verification; no article visual success claimed.
+- Checks: Admin GraphQL schema validation passed; typecheck passed before final Liquid edits. Earlier Theme Check passed with warnings; final Theme Check fails with two UnsupportedDocTag errors in new blog/article section headers and one existing warning. Toolkit Liquid validator missing dependency. Repository build blocked by active dev lock; isolated build passed before final layout edits only.
+- User stopped work and requested saved handoff. Updated HANDOFF/BRIEF/TODO; no commit/push/deployment. Preserve pre-existing assets/docs changes.
+
+
+## 2026-11-08 — NEWS-003: article photo strips; ABOUT-002: content comparison
+
+- Added article-only initialization in `frontend/entrypoints/ts/article.ts`; moves original image-only paragraph runs of 3+ into a Liquid template in `sections/article.liquid`. Reuses owned Embla with `loop`/`dragFree`, 420px desktop and 280px mobile, full viewport bleed, native previous/next buttons, no automatic scrolling. One/two-image runs retain existing layout; no-JS retains original content. Section load/unload lifecycle supported; hooks documented in AGENTS.
+- Isolated senior review flagged duplicate generic carousel initialization and loop fallback with insufficient widths; used owned carousels and 55%/85% slide widths. Fixed frames use cover cropping.
+- `scripts/check-article-carousel.mjs` passes against Chrome 9346/local preview: Djibouti groups [3,3,5], all 16 images retained, viewport-edge geometry/no document overflow at 1440 and 390px, repeated wrap navigation, 1/2/3-image threshold and text/caption boundaries, repeated section load. First test attempt had a fixture-string escape error; corrected and reran successfully.
+- `bun run typecheck` passed. Repository `bun run build` blocked by active development lock PID 51835; isolated production build passed in `/private/tmp/wildsea-article-build-bxdcngpr` with final source. Generated production files not copied over active dev state. `bun run theme-check` passed with 18 existing warnings (17 dev URLs, one gallery asset). Added blog/article to the existing section LiquidDoc compatibility exclusions; previously these caused two checker errors. Toolkit Liquid validator remains unavailable due to missing `@shopify/theme-check-common`.
+- User then requested About content comparison. Read exported About markdown/JSON, local template and live browser DOM including all five hidden modal biographies. Forced image decoding: all 27 rendered image nodes loaded. Six hero slides, five portraits and four partner logos traced to import request source URLs. Findings recorded in `docs/ABOUT-CONTENT-AUDIT.md`; no About content edits.
+- No commit, push or production deployment. Existing working-tree changes preserved.
+
+
+## 2026-11-08 — ABOUT-003: original copy; DEST-002: closed photo badges
+
+- Restored `templates/page.about.json` story heading to Why us, cleared replacement kicker/points, and replaced shortened text with three exact original Why us paragraphs plus a Mission subheading and both original Mission paragraphs. Source `data/legacy_website/pages/75156ef5d1560fb3.md`; retained source's “more than 12 years” wording as requested. Same existing section/photo; no new layout or JS. Exact paragraph equality checked locally; all five source paragraphs and both headings verified in live preview DOM.
+- User then requested prominent closed labels on destination listing photos. Moved existing `closed` badge inside photo wrapper in `sections/destination-listing.liquid`; scoped overlay styling in `snippets/destination-styles.liquid` uses solid sand/dark colors, 16px inset, bounded width and full opacity. Last-slots behavior unchanged; no new hooks.
+- Isolated senior reviews passed both approaches. Chrome on local `/pages/destinations`: seven cards, exactly two photo badges (Nubian Flat/Reef), no closed body badges, label bounds inside photos, opaque absolute placement and 12px font, no page overflow at 1440px and 390px. Mobile screenshot inspected: `/private/tmp/wildsea-closed-badges-390.png`; desktop counterpart also saved.
+- Final `bun run typecheck` passed. Final `bun run theme-check` passed with 18 existing warnings. Final isolated production build passed in `/private/tmp/wildsea-article-build-bxdcngpr` after copying final About template, destination listing section and shared stylesheet. Active dev server/lock preserved; no production assets copied back over dev state. `git diff --check` passed. Toolkit Liquid validator still has the previously recorded missing dependency. No commit/push/deployment.
+
+## 2026-11-08 — Destination content from legacy export
+
+- Article strips: Embla loop removed, uncropped variable-width slides, centred when static.
+- Six destination templates populated from `data/legacy_website` via `scripts/build_destination_templates.py`; 99 photos uploaded READY; six metaobjects updated (booking/brochure mailto, missing season/duration). Socotra news → native articles. See DESTINATIONS.md.
+- Validation: all seven destination pages HTTP 200 on 127.0.0.1:9292, 0 Liquid errors, every planned image and news article rendered; Chrome desktop check of Djibouti and Nubian Reef hero/liveaboard. Theme Check: 0 errors, 18 existing warnings. Mobile/Theme Editor QA with user. No build, commit or push.

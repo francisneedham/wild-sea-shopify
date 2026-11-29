@@ -1,0 +1,110 @@
+{
+  "data": {
+    "files": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/46523303002225",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-09.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303034993",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-01.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303067761",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-07.webp?v=1794172373"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303100529",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-03.webp?v=1794172373"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303133297",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-02.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303166065",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-04.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303198833",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-06.webp?v=1794172373"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303231601",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-05.webp?v=1794172373"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303264369",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-13.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303297137",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-12.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303329905",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-10.jpg?v=1794172373"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303362673",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-11.webp?v=1794172372"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/46523303395441",
+          "fileStatus": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/wildsea-socotra-fly-08.webp?v=1794172372"
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 20,
+      "actualQueryCost": 5,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1995,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": {
+        "id": "gid://shopify/Article/635027390577",
+        "handle": "new-week-new-djibouti-adventure",
+        "title": "New Week, New Djibouti Adventure!"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

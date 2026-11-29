@@ -1,0 +1,19 @@
+{
+ "id": "gid://shopify/Metaobject/650324279409",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "season",
+    "value": "Apr–May / Oct–Nov"
+   },
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Djibouti%20fishing%20trip%20enquiry"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Djibouti%20brochure%20request"
+   }
+  ]
+ }
+}

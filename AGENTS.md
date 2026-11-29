@@ -130,6 +130,7 @@ Any PR introducing a new `data-js` hook must update this table in the same PR.
 - Generic modal (`ts/theme.ts`): `data-dialog-open="<dialog id>"` opens a `<dialog data-dialog>`; `data-dialog-close` or a backdrop click closes it. Only `dialog[data-dialog]` is handled (cart/search drawers keep their own logic).
 - Title reveal wraps forced line breaks in `span.reveal-break`; style accent words with `span:not(.reveal-break)`, never a bare `h1 span`.
 - Home hero (`ts/index.ts`): `hero-video`, `hero-film`, `hero-film-open`, `hero-film-close`, `hero-film-frame`
+- Article (`ts/article.ts`): `article-content`, `article-carousel-template`. Runs of 3+ consecutive image-only paragraphs move into owned Embla strips; one/two-image runs retain the Liquid/CSS layout.
 
 ## Theme Preview
 

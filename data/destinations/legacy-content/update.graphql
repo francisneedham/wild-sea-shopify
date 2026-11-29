@@ -1,0 +1,1 @@
+mutation Update($id: ID!, $metaobject: MetaobjectUpdateInput!) { metaobjectUpdate(id: $id, metaobject: $metaobject) { metaobject { handle fields { key value } } userErrors { field message code } } }

@@ -1,0 +1,1 @@
+mutation CreateBlog($blog: BlogCreateInput!) { blogCreate(blog: $blog) { blog { id handle title } userErrors { field message } } }

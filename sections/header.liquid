@@ -40,7 +40,7 @@
       {% if section.settings.menu.links == blank %}
         <a href="{{ routes.root_url }}pages/destinations">Destinations</a>
         <a href="{{ routes.all_products_collection_url }}">Shop</a>
-        <a href="https://www.wildseaexpedition.com/en/news">News</a>
+        <a href="{{ blogs['news'].url }}">News</a>
         <a href="{{ routes.root_url }}pages/about">About</a>
       {% endif %}
       {% for link in section.settings.menu.links %}
@@ -78,7 +78,7 @@
             {% if section.settings.menu.links == blank %}
               <a href="{{ routes.root_url }}pages/destinations">Destinations</a>
               <a href="{{ routes.all_products_collection_url }}">Shop</a>
-              <a href="https://www.wildseaexpedition.com/en/news">News</a>
+              <a href="{{ blogs['news'].url }}">News</a>
               <a href="{{ routes.root_url }}pages/about">About</a>
             {% endif %}
             {% for link in section.settings.menu.links %}

@@ -1,0 +1,19 @@
+{
+ "id": "gid://shopify/Metaobject/650324738161",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "fishing_days",
+    "value": "Two-week remote trips"
+   },
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20fly%20fishing%20trip%20enquiry"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20fly%20fishing%20brochure%20request"
+   }
+  ]
+ }
+}

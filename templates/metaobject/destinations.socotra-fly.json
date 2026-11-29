@@ -3,67 +3,684 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/wildsea-socotra-fly-09.webp",
+        "image_alt": "A fly angler holding a parrotfish in clear shallow water on Socotra",
         "kicker": "Guided fishing expedition",
-        "tagline": "Uncharted water.",
-        "intro": "An exploratory fly fishing journey across Socotra’s beaches and reefs.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "tagline": "Fly fishing frontier.",
+        "intro": "Parrotfish, trevally and GT on a single #9 rod.\nA pioneering fly expedition to Socotra’s remote coast.",
+        "button_label": "Book your fishing trip",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "Explore Socotra’s Indian Ocean shores with a fly rod, from trevally and bonefish to permit, triggerfish and reef species."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "The approach",
-            "heading": "A fly fishing frontier",
-            "text": "<p>The original expedition describes a pioneering trip with varied shore and boat opportunities.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "The species",
-            "heading": "Many ways to fish",
-            "text": "<p>Trevally, bonefish, permit, triggerfish, snapper and other reef fish appear in the legacy species list.</p>"
+            "label": "Seasons",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "The timing",
-            "heading": "Limited windows",
-            "text": "<p>The legacy guide names October, March and April as fly fishing windows. Confirm current departures with the team.</p>"
+            "label": "Trip schedule",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Camp",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Tackle",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "The Galápagos of the Indian Ocean",
+        "heading": "25 species.\nOne rod.\nNo easy fish.",
+        "text": "<p>Socotra’s biodiversity makes it a true last frontier for fly fishing. Almost everything is fished on an #8 or #9 rod, whatever the species: simpler, but far more challenging when the same rod can meet 25 different fish.</p><p>This is still a pioneering trip. We have only started to explore the island’s fly potential, and we expect new discoveries. To give the best fishing, we take only a few anglers during the best moon phase.</p>",
+        "image": "shopify://shop_images/wildsea-socotra-fly-01.webp",
+        "image_alt": "A fly angler on a remote Socotra beach beneath the mountains",
+        "caption": "Remote beaches, cliffs and dunes. Fishing results vary.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "Around 25 species on #8–9 rods"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "users-round",
+            "text": "Few anglers, best moon phase"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "compass",
+            "text": "Remote, camp-based exploration"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Plan my fishing trip",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "What you’ll fish for",
+        "heading": "One island. Endless variety.",
+        "intro": "Possible species from the beach on a #9 rod, from parrotfish to GT.",
+        "strip_label": "Also in these waters",
+        "strip_text": "Bohar snapper · Emperors · Green jobfish · Indian threadfin · Queenfish · Spanish mackerel · Pompano"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "Parrotfish",
+            "kicker": "Beach & reef",
+            "text": "<p>Four species of parrotfish, often found in schools while walking the beach. Strong tippet pulls them clear of the structure.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "Trevally & GT",
+            "kicker": "Bluefin to giant",
+            "text": "<p>Bluefin, yellow-spotted, big-eye and blue-barred trevally, plus GT for anglers ready for the toughest fight on a fly.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Permit, bonefish & triggers",
+            "kicker": "Sight fishing",
+            "text": "<p>Permit, bonefish, milkfish, titan and blue triggerfish from the beaches. Fish here are selective: accuracy and finesse win.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "Choose your fishing window.",
+        "intro": "Socotra can be fished safely for a little under four months a year.",
+        "note": "Strong winds make the most productive spots impassable for about seven months a year. Exact departures are confirmed by our team.",
+        "note_icon": "wind"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Autumn window",
+            "heading": "October",
+            "text": "<p>Good fly fishing success as the winds drop after the summer.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Spring window",
+            "heading": "March — April",
+            "text": "<p>The second fly window, timed with the best moon phase.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Trip schedule",
+        "heading": "Built for the remote coast.",
+        "note": "Trip pricing, confirmed departures and package details are supplied personally. Choose a preferred window in the enquiry form.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Remote fly expedition",
+            "heading": "Two weeks out there.",
+            "text": "<p>We currently offer two-week fly trips to the most remote areas, with time to target the most uncommon and trophy species in this ocean.</p>",
+            "specs": "Format | Two-week expedition\nGroup | Few anglers, best moon phase\nBoats | 2 local fishing boats\nBase | Coastal tented camp",
+            "button_label": "Enquire about the fly expedition",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Still pioneering",
+            "heading": "An exploration mindset.",
+            "text": "<p>Socotra’s fly fishing is still being discovered. Expect new spots, new species and the chance to try dredging for something big.</p>",
+            "specs": "Beach rods | #8–9\nOffshore | #12, fast sinking line\nFocus | Sight fishing on foot\nPricing | Personal quotation",
+            "dark": true,
+            "button_label": "Talk to our guides",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "camp": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your coastal base camp",
+        "heading": "Sleep by the sea.\nWake up to fish.",
+        "text": "<p>On Socotra the only way to fish is from a camp we run. Each angler has a double tent with mattress, sheets and pillows. Large dining and kitchen tents bring the group together.</p><p>A cook prepares simple, local food: fresh bread, rice, pasta, fish, eggs and, in season, lobster. Soft drinks are included. Alcohol is not sold on the island, but you may bring your own from other airports.</p>",
+        "image": "shopify://shop_images/wildsea-socotra-fly-07.webp",
+        "image_alt": "Sleeping tents on the sand at the Socotra fly fishing camp",
+        "caption": "A tented camp, not a hotel. The coast is part of the experience.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Tents",
+            "value": "Individual double tent per angler"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Water",
+            "value": "2,000-litre fresh-water tank & shower"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Support",
+            "value": "Cook, interpreter and jeep"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Comms",
+            "value": "Satellite phones available"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4"
+      ]
+    },
+    "boats": {
+      "type": "destination-editorial",
+      "settings": {
+        "background": "none",
+        "flush_top": true,
+        "kicker": "Small groups. Local boats.",
+        "heading": "Four anglers.\nTwo boats.\nOne wild island.",
+        "text": "<p>We fish from local fibreglass boats, about eight metres long with 40 hp engines. Standard trips are based on four anglers fishing from two boats.</p><p>Fishing villages are few and far apart, sometimes reachable only by boat, beneath high cliffs, sand dunes and uninhabited islands.</p>",
+        "image": "shopify://shop_images/wildsea-socotra-fly-03.webp",
+        "image_alt": "A fly angler fighting a fish from the rocks on Socotra",
+        "caption": "Local boats reach beaches that are otherwise out of reach.",
+        "reverse": true
+      },
+      "blocks": {
+        "button-1": {
+          "type": "button",
+          "settings": {
+            "label": "Get the full camp & trip details",
+            "target": "brochure",
+            "style": "text",
+            "icon": "download"
+          }
+        }
+      },
+      "block_order": [
+        "button-1"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "Fish, beaches and camp life from our Socotra fly expeditions.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-09.webp",
+            "group": "Catches",
+            "caption": "A parrotfish on the fly.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-02.webp",
+            "group": "Catches",
+            "caption": "Parrotfish and reel on the rocks.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-04.webp",
+            "group": "Catches",
+            "caption": "A reef fish from the beach.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-06.webp",
+            "group": "Catches",
+            "caption": "A triggerfish on the fly.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-05.webp",
+            "group": "Catches",
+            "caption": "Triggerfish teeth, up close.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-03.webp",
+            "group": "On the coast",
+            "caption": "Fighting a fish from the rocks.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-01.webp",
+            "group": "On the coast",
+            "caption": "A remote beach beneath the mountains.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-13.webp",
+            "group": "On the coast",
+            "caption": "Turquoise water and white sand from above.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-12.webp",
+            "group": "On the coast",
+            "caption": "Waves over the reef at dusk.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-10.jpg",
+            "group": "On the coast",
+            "caption": "Sunset on the rocky shore.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-11.webp",
+            "group": "On the coast",
+            "caption": "A local fisherman on the rocks.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-07.webp",
+            "group": "Base camp",
+            "caption": "The camp’s sleeping tents.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-socotra-fly-08.webp",
+            "group": "Base camp",
+            "caption": "The dining table, set beside the sea.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Fly tackle for selective fish.",
+        "intro": "Carry the right selection of flies, tied correctly with the right materials. Bring backup #9–10 and #12 rods.",
+        "callout_text": "Want help with your fly selection? Our guides can check your setup and recommend expedition-ready gear.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Bonefish & trevally",
+            "heading": "Beach #8",
+            "specs": "Rod | 9 ft #8\nReel | Saltwater disc drag · 200 m+ 50 lb braid\nLine | Tropical weight-forward floating\nTippet | 16–30 lb fluorocarbon"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Parrotfish & reef species",
+            "heading": "Reef #9–10",
+            "specs": "Rod | 9 ft #9–10\nReel | 200 m+ 50 lb braid\nTippet | 25–30 lb fluorocarbon, 70 lb butt\nFlies | Spawning Shrimp, Flexo Crab, Gotcha"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "GT & offshore",
+            "heading": "Offshore #12",
+            "specs": "Rod | 9 ft #12\nReel | 200 m+ 60 lb braid\nLine | Fast sinking\nFlies | Mega Clouser 4/0–6/0"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "Your personal quotation confirms the final itinerary, price, accommodation and all inclusions before booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "All services on Socotra\nCamp accommodation and meals\nSoft drinks\nLocal boats and guiding",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "Visa, arranged by our team\nFlights from Cairo or Dubai to Socotra, arranged by our team\nInternational flights to Cairo or Dubai\nSingle-tent supplement, where applicable\nTips",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Socotra?",
+            "answer": "<p>Book your international flight to Cairo or Dubai. Our team arranges the flight from there to Socotra.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "What about the visa and passport?",
+            "answer": "<p>We arrange your visa with a copy of your passport by email. Your passport must be valid for at least six months and contain no Israeli visas.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "What about health and insurance?",
+            "answer": "<p>There are no tropical diseases such as yellow fever on Socotra, and no vaccinations are required. Two modern hospitals operate on the island. Travel, medical and evacuation insurance are required.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "Is this trip right for my fly fishing experience?",
+            "answer": "<p>Fish are selective and often fished on foot, so accurate casting matters. Tell us your experience and goals so we can help you prepare.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        },
+        "question-6": {
+          "type": "question",
+          "settings": {
+            "question": "How are dates and prices confirmed?",
+            "answer": "<p>Send a booking enquiry with your preferred window. Our team personally confirms departures, space, pricing and terms before anything is booked.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5",
+        "question-6"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Plan your next trip.",
-        "text": "Tell us your preferred window. Our team will confirm current departures and arrangements.",
-        "link_label": "Enquire about Socotra Fly Fishing",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20Fly%20Fishing%20expedition"
+        "kicker": "Your next fishing story",
+        "heading": "Make Socotra\nyour next cast.",
+        "text": "Tell us which fish you want on the fly. We’ll help shape the expedition.",
+        "primary_label": "Book your fishing trip",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "news": {
+      "type": "home-news",
+      "settings": {
+        "kicker": "Reports from the island",
+        "heading": "Latest news.",
+        "link": "shopify://blogs/news",
+        "link_label": "All news",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "story-1": {
+          "type": "story",
+          "settings": {
+            "article": "news/socotra-uncovered-new-frontiers-in-fly-fishing"
+          }
+        },
+        "story-2": {
+          "type": "story",
+          "settings": {
+            "article": "news/protecting-socotra-through-responsible-tourism-supporting-communities-conserving-nature-and-building-a-sustainable-future"
+          }
+        }
+      },
+      "block_order": [
+        "story-1",
+        "story-2"
+      ]
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Socotra · Fly fishing",
+        "summary": "Two-week trips · Small group · Fly only",
+        "brochure_label": "Brochure",
+        "book_label": "Book now"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "camp",
+    "boats",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "news",
+    "booking"
   ]
 }

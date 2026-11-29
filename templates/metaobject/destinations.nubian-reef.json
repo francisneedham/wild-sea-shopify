@@ -3,67 +3,664 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Reef.webp",
+        "image_alt": "A laughing angler holding a giant trevally on the boat in Sudan",
         "kicker": "Guided fishing expedition",
-        "tagline": "The remote Red Sea.",
-        "intro": "Remote reefs, open blue water and varied saltwater fishing. This expedition is temporarily closed.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "tagline": "Red Sea popping.",
+        "intro": "GT, dogtooth tuna and coral trout.\nA liveaboard expedition along 650 km of almost uninhabited coast.",
+        "button_label": "Register your interest",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "A Red Sea liveaboard expedition through remote Sudanese reefs for giant trevally, dogtooth tuna and other reef and pelagic species. Temporarily closed."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "Current status",
-            "heading": "Temporarily closed",
-            "text": "<p>This expedition remains visible for reference. Ask the team for updates before making travel plans.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "The fishery",
-            "heading": "Reefs and blue water",
-            "text": "<p>The legacy itinerary describes popping, lure casting and jigging across Sudan’s Red Sea reefs.</p>"
+            "label": "Season",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "The format",
-            "heading": "Liveaboard exploration",
-            "text": "<p>The original standard itinerary includes six fishing days from a motherboat, with extended journeys described separately.</p>"
+            "label": "Trip options",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Liveaboard",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Equipment",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "Port Sudan · Red Sea",
+        "heading": "Pristine reefs.\nAlmost no one\nelse out there.",
+        "text": "<p>Sudan’s 650 km Red Sea coast is almost uninhabited and still one of the purest fisheries anywhere. Deep and shallow reefs, flats, lagoons, mangroves and coral create a huge range of fishing.</p><p>GT, coral trout, groupers, emperors, barracuda, red snapper, Napoleon wrasse, sharks, bluefin trevally and a remarkable population of dogtooth tuna live here. Only barbless hooks are allowed, for safety on board and respect for the fish.</p>",
+        "image": "shopify://shop_images/wildsea-nubian-reef-03.webp",
+        "image_alt": "An angler hugging a large dogtooth tuna on the boat",
+        "caption": "Actual catches from our Sudan expeditions. Fishing results vary.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "GT, dogtooth tuna & coral trout"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "compass",
+            "text": "A different area every fishing day"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "check",
+            "text": "Barbless hooks only"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Register my interest",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "What you’ll fish for",
+        "heading": "Reefs, drop-offs and flats.",
+        "intro": "Wildsea has fished Sudan extensively, with the knowledge to fish undisturbed areas safely.",
+        "strip_label": "Also in these waters",
+        "strip_text": "Napoleon wrasse · Red snapper · Groupers · Emperors · Barracuda · Sharks · Bluefin trevally"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "Popping",
+            "kicker": "GT & reef predators",
+            "text": "<p>Reefs crowd the seaward coast. On poppers you can hook GTs, red snapper, coral trout, groupers, emperors, big barracuda, Napoleon wrasse, dogtooth tuna and sharks.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "Jigging",
+            "kicker": "Dogtooth tuna",
+            "text": "<p>Probably the most productive technique in Sudan. Drop-offs hold a stunning concentration of dogtooth tuna, typically 7–15 kg, and multiple hook-ups on the first drop are common.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Shore & flats",
+            "kicker": "Wading the islands",
+            "text": "<p>Walk the flats with a medium-light rod for triggerfish, trevally and barracuda, or cast heavy tackle from the reef edge for big GT, Napoleon and sharks.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "When we fish the reef.",
+        "intro": "Departures rotate between zones week by week to reduce fishing pressure.",
+        "note": "Sudan trips are temporarily closed. Register your interest and we’ll contact you when departures reopen."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Popping & jigging season",
+            "heading": "March — June",
+            "text": "<p>The best season to fish Sudan with poppers and jigs.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Two ways to fish Sudan",
+        "heading": "Choose your expedition.",
+        "note": "Departures are currently closed. Dates, pricing and package details will be shared when trips reopen.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "The most popular trip",
+            "heading": "Standard trip.",
+            "text": "<p>Six full days of fishing, a different area every day. Zones change week by week, so you fish undisturbed water.</p>",
+            "specs": "Fishing | 6 full days\nItinerary | A new area each day\nBase | Liveaboard from Port Sudan\nFishing boats | Two 8 m fibreglass boats",
+            "button_label": "Register interest",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Go further",
+            "heading": "Extended & discovery.",
+            "text": "<p>Nine to 13 days to reach very remote, almost unfished areas, further north or south depending on season and conditions, including the best popping and jigging grounds.</p>",
+            "specs": "Fishing | 9–13 full days\nRoute | Far north or deep south\nFocus | Popping & jigging grounds\nPricing | Personal quotation",
+            "dark": true,
+            "button_label": "Register interest",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "boats": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your home on the water",
+        "heading": "Built for the\nNorth Sea.\nAt home in Sudan.",
+        "text": "<p>Built to work in the European North Sea, Don Questo has excellent seaworthiness. It can hold station where typical liveaboards would run for shelter, keeping interruptions to the fishing programme to a minimum.</p><p>Comfortable for six guests, with Italian ownership and 25 years of experience in Sudan. Cabins have washbasins with hot and cold water; four showers and five toilets serve the guests.</p>",
+        "image": "shopify://shop_images/wildsea-nubian-reef-04.webp",
+        "image_alt": "The MY Don Questo liveaboard with a fishing boat and dolphins",
+        "caption": "MY Don Questo, our mothership in Sudan.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Boat",
+            "value": "MY Don Questo, ex-North Sea vessel"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Length",
+            "value": "33 metres"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Width",
+            "value": "8 metres"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Speed",
+            "value": "9 knots cruise"
+          }
+        },
+        "spec-5": {
+          "type": "spec",
+          "settings": {
+            "label": "Cabins",
+            "value": "7 double and 1 triple"
+          }
+        },
+        "spec-6": {
+          "type": "spec",
+          "settings": {
+            "label": "Fishing boats",
+            "value": "Two 8 m fibreglass boats"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4",
+        "spec-5",
+        "spec-6"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "GT, dogtooth tuna and reef fish from our Sudan expeditions.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Reef.webp",
+            "group": "Giant trevally",
+            "caption": "A giant trevally and a big smile.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-06.webp",
+            "group": "Giant trevally",
+            "caption": "Three anglers, three GTs.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g07.webp",
+            "group": "Giant trevally",
+            "caption": "A GT on the popper.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g41.webp",
+            "group": "Giant trevally",
+            "caption": "A GT in the shallows by the mangroves.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Reef_c1867332-c6d3-4f90-9cde-7f5755fe9efb.webp",
+            "group": "Dogtooth tuna",
+            "caption": "A dogtooth tuna at sunset.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-03.webp",
+            "group": "Dogtooth tuna",
+            "caption": "Dogtooth tuna, the jigging prize.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g11.webp",
+            "group": "Dogtooth tuna",
+            "caption": "Teeth of a dogtooth tuna.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g08.webp",
+            "group": "Reef fish",
+            "caption": "A vivid coral grouper.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g10.webp",
+            "group": "Reef fish",
+            "caption": "A Napoleon wrasse.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g17.jpg",
+            "group": "Reef fish",
+            "caption": "A red coral grouper.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g25.webp",
+            "group": "Reef fish",
+            "caption": "A big grouper on the boat.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g28.webp",
+            "group": "Reef fish",
+            "caption": "A red snapper.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g19.webp",
+            "group": "Reef fish",
+            "caption": "A barracuda from the reef.",
+            "featured": false
+          }
+        },
+        "photo-14": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g38.webp",
+            "group": "Reef fish",
+            "caption": "A shark caught and released.",
+            "featured": false
+          }
+        },
+        "photo-15": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-g44.webp",
+            "group": "Reef fish",
+            "caption": "Grouper, up close.",
+            "featured": false
+          }
+        },
+        "photo-16": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-reef-04.webp",
+            "group": "On board",
+            "caption": "MY Don Questo with dolphins.",
+            "featured": false
+          }
+        },
+        "photo-17": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Reef_8d296eb9-a24c-463f-bef3-0035d6a46608.webp",
+            "group": "On board",
+            "caption": "A jig working the drop-off.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13",
+        "photo-14",
+        "photo-15",
+        "photo-16",
+        "photo-17"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Built for this kind of fishing.",
+        "intro": "Heavy popping and deep jigging demand tackle you can trust. Discuss your equipment with our guides before travelling.",
+        "callout_text": "Want help choosing your tackle? Our guides can check your setup and recommend expedition-ready gear.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Heavy & light",
+            "heading": "Popping",
+            "specs": "Heavy rod | 170–200 g · 8–10 kg drag\nLight rod | 100–120 g · 6 kg drag\nLine & leader | 150 lb braid · 200 lb leader\nLures | Poppers 80–140 g · stickbaits 18–24 cm"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Dogtooth tuna",
+            "heading": "Jigging",
+            "specs": "Medium rod | Around 300 g jigs · 50–60 lb line\nHeavy rod | 400–500 g · PE 6–8\nJigs | 180–300 g\nReels | 10000 medium · 18000–20000 heavy"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "Flats & reef edge",
+            "heading": "Shore fishing",
+            "specs": "Rod | ¾ oz casting rod\nReel | 5000 size\nLine | 20–30 lb braid · 40–50 lb leader\nLures | Minnows, small poppers, metal jigs"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "Your personal quotation confirms the final itinerary, price, accommodation and all inclusions before booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "Double-cabin accommodation on MY Don Questo, full board\nCruise from and back to Port Sudan\nAll land transportation\nMineral water, tea, coffee and juice",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "Visa\nSoft and alcoholic drinks\nInternational flights\nTips and personal expenses",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "Can I book this trip now?",
+            "answer": "<p>Not at the moment. Sudan expeditions are temporarily closed. Register your interest and our team will contact you as soon as departures reopen.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Port Sudan?",
+            "answer": "<p>The expedition starts and ends in Port Sudan. The original itinerary recommends Ethiopian Airlines via Addis Ababa; our team helps find the best flight for your departure once trips reopen.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "What about the visa?",
+            "answer": "<p>We arrange the tourist visa with a copy of your passport by email. Your passport must be valid for at least six months and contain no Israeli visas. Allow about one month, so send your passport as soon as you book. No vaccinations are required.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "What about safety and travel advice?",
+            "answer": "<p>Departures stay closed until conditions allow. Before any trip reopens, our team reviews current travel advice. Travel, medical and evacuation insurance are required, and fishing guides are trained in emergency first response.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Follow future expeditions.",
-        "text": "This trip is temporarily closed. Contact our team for future updates.",
-        "link_label": "Ask for updates",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Reef%20expedition"
+        "kicker": "Temporarily closed",
+        "heading": "Be first back\nto the Nubian Reef.",
+        "text": "Sudan departures are paused. Leave your details and we’ll contact you when trips reopen.",
+        "primary_label": "Register your interest",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Nubian Reef · Temporarily closed",
+        "summary": "6–13 fishing days · Liveaboard · Popping & jigging",
+        "brochure_label": "Brochure",
+        "book_label": "Register interest"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "boats",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "booking"
   ]
 }

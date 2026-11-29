@@ -12,6 +12,7 @@ Use **merchant-owned metafields on products and variants** as the source of trut
 | Product, Rods | `specs.rod_length_label` | single-line text | Original display form, such as `7'6"` |
 | Product, Rods | `specs.rod_drag_recommended_kg` | decimal | Only explicitly recommended drag |
 | Product, Rods | `specs.rod_made_in` | single-line text | Country stated in source; blank if absent |
+| Variant, Rods | `specs.rod_length_cm`, `specs.rod_length_label` | decimal + single-line text | Model-specific length on Orquestra variants |
 | Variant, Rods | `specs.rod_pe_min`, `specs.rod_pe_max` | decimal | Source PE endpoints for PDP display; not shopper filters |
 | Variant, Rods | `specs.rod_pe_supported` | list of single-line text | Shopper Line PE filter; standard supported ratings |
 | Variant, Rods | `specs.rod_casting_weight` | single-line text | Exact text shopper filter and PDP display, e.g. `60–180 g` |
@@ -23,9 +24,9 @@ Use **merchant-owned metafields on products and variants** as the source of trut
 
 Orquestra 759/7106 is one product with two distinct rod models as `Size` variants. Its model-specific length, PE, casting and maximum drag stay on variants. Shared origin remains on PRODUCT.
 
-Product description remains editorial prose: action, use, target fish and rigging advice. The PDP now renders populated product and selected-variant specifications from metafields under the description. Legacy spec prose still appears inside some descriptions and needs content cleanup. Numeric Search & Discovery filters select exact stored values; range-overlap behavior for specs such as PE 8–10 needs a separate filter-UX decision. Do not present inferred values as source facts.
+Product description remains editorial prose: action, use, target fish and rigging advice. The PDP now renders populated product and selected-variant specifications from metafields under the description. Legacy spec prose still appears inside some descriptions and needs content cleanup. The PE rating list handles overlap for confirmed ranges; casting-weight text uses exact labels, so overlapping casting intervals remain separate filter choices. Do not present inferred values as source facts.
 
-The three shopper-facing rod filters are variant metafields: `rod_drag_max_kg`, `rod_pe_supported`, and `rod_casting_weight`. PE choices use ratings 0.8, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 15. A confirmed PE 6–10 rod carries PE 6, PE 8 and PE 10 while the PDP says 6–10. Maximum-only PE sources get their known endpoint only; Kusanagi's conflicting PE stays blank. Numeric endpoints are variant source fields, not separate filters. [Storefront filter UX](https://shopify.dev/docs/storefronts/themes/navigation-search/filtering/storefront-filtering/storefront-filtering-ux), [Search & Discovery filter types](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-filters).
+The three shopper-facing rod filters are variant metafields: `rod_drag_max_kg`, `rod_pe_supported`, and `rod_casting_weight`. PE choices use ratings 0.8, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 15. A confirmed PE 6–10 rod carries PE 6, PE 8 and PE 10 while the PDP says 6–10. Maximum-only PE sources get their known endpoint only; Kusanagi's conflicting PE stays blank. PE numeric endpoints remain variant source fields for the PDP, not separate filters. [Storefront filter UX](https://shopify.dev/docs/storefronts/themes/navigation-search/filtering/storefront-filtering/storefront-filtering-ux), [Search & Discovery filter types](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-filters).
 
 ## Casting-weight filter audit
 
@@ -76,7 +77,7 @@ Variant filter definitions use `PUBLIC_READ` storefront access. `specs.color_fam
 ## Sequence
 
 1. Confirm missing lure values and ambiguous rod fields against maker data or merchant knowledge. Keep conflicts blank until resolved.
-2. Enable lure and rod metafield filters in Search & Discovery. Rod filters must account for Orquestra's variant-level fields; the theme already renders `collection.filters`.
+2. In Search & Discovery, add the three PRODUCTVARIANT rod filters: **Maximum drag** (`specs.rod_drag_max_kg`), **Line PE** (`specs.rod_pe_supported`), and **Casting weight** (`specs.rod_casting_weight`). Do not select PE endpoint fields. The theme already renders `collection.filters`; verify Orquestra's two models filter independently. Add lure filters separately as described in [LURE-FILTERS.md](LURE-FILTERS.md).
 3. PDP spec table is implemented. Clean duplicate legacy spec text in descriptions after content review; user owns frontend/Theme Editor checks.
 
 Sources: [Shopify Search & Discovery filter types](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-filters), [metaobject references](https://help.shopify.com/en/manual/custom-data/metaobjects/referencing-metaobjects).

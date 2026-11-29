@@ -1,0 +1,26 @@
+{
+  "data": {
+    "articleCreate": {
+      "article": null,
+      "userErrors": [
+        {
+          "field": [
+            "article"
+          ],
+          "message": "Caricamento dell'immagine non riuscito. Image https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-fb84db6f94e0d42573fb.webp?v=1794157224 failed to download. - timeout reached. Make sure file can be downloaded successfully."
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+mutation Create($files: [FileCreateInput!]!) { fileCreate(files: $files) { files { id fileStatus } userErrors { field message } } }

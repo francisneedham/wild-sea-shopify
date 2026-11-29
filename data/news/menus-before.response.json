@@ -1,0 +1,135 @@
+{
+  "data": {
+    "menus": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Menu/231671922801",
+          "title": "Main menu",
+          "handle": "main-menu",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/647181074545",
+              "title": "Destinations",
+              "type": "PAGE",
+              "url": "/pages/destinations",
+              "resourceId": "gid://shopify/Page/162994716785",
+              "tags": [],
+              "items": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/553595142257",
+              "title": "Shop",
+              "type": "CATALOG",
+              "url": "/collections/all",
+              "resourceId": null,
+              "tags": [],
+              "items": [
+                {
+                  "id": "gid://shopify/MenuItem/647183237233",
+                  "title": "Lures",
+                  "type": "COLLECTION",
+                  "url": "/collections/lures",
+                  "resourceId": "gid://shopify/Collection/513350434929",
+                  "tags": [],
+                  "items": []
+                },
+                {
+                  "id": "gid://shopify/MenuItem/647183663217",
+                  "title": "Rods",
+                  "type": "COLLECTION",
+                  "url": "/collections/rods",
+                  "resourceId": "gid://shopify/Collection/513350533233",
+                  "tags": [],
+                  "items": []
+                },
+                {
+                  "id": "gid://shopify/MenuItem/647183695985",
+                  "title": "Clothing",
+                  "type": "COLLECTION",
+                  "url": "/collections/clothing",
+                  "resourceId": "gid://shopify/Collection/513350566001",
+                  "tags": [],
+                  "items": []
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/MenuItem/553595175025",
+              "title": "News",
+              "type": "PAGE",
+              "url": "/pages/contact",
+              "resourceId": "gid://shopify/Page/112960503921",
+              "tags": [],
+              "items": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/647181566065",
+              "title": "About",
+              "type": "PAGE",
+              "url": "/pages/contact",
+              "resourceId": "gid://shopify/Page/112960503921",
+              "tags": [],
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Menu/231671955569",
+          "title": "Footer menu",
+          "handle": "footer",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/553595207793",
+              "title": "Search",
+              "type": "SEARCH",
+              "url": "/search",
+              "resourceId": null,
+              "tags": [],
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Menu/231671988337",
+          "title": "Customer account main menu",
+          "handle": "customer-account-main-menu",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/553595240561",
+              "title": "Orders",
+              "type": "CUSTOMER_ACCOUNT_PAGE",
+              "url": "https://shopify.com/70675333233/account/orders",
+              "resourceId": "gid://shopify/CustomerAccountPage/81545363569",
+              "tags": [],
+              "items": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/553595273329",
+              "title": "Profile",
+              "type": "CUSTOMER_ACCOUNT_PAGE",
+              "url": "https://shopify.com/70675333233/account/profile",
+              "resourceId": "gid://shopify/CustomerAccountPage/81545396337",
+              "tags": [],
+              "items": []
+            }
+          ]
+        }
+      ],
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": "eyJsYXN0X2lkIjoyMzE2NzE5ODgzMzcsImxhc3RfdmFsdWUiOjIzMTY3MTk4ODMzN30="
+      }
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 38,
+      "actualQueryCost": 4,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1996,
+        "restoreRate": 100
+      }
+    }
+  }
+}

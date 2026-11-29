@@ -1,0 +1,1 @@
+query Articles($id: ID!, $after: String) { blog(id: $id) { articles(first: 100, after: $after) { nodes { id handle title body summary tags author { name } publishedAt image { url } } pageInfo { hasNextPage endCursor } } } }

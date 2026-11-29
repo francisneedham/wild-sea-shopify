@@ -3,67 +3,667 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/wildsea-nubian-flat-09.webp",
+        "image_alt": "An angler kneeling in the water with a giant trevally caught on the fly",
         "kicker": "Guided fishing expedition",
-        "tagline": "A fly fisher’s wilderness.",
-        "intro": "Expansive flats and a diverse reef fishery. This expedition is temporarily closed.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "tagline": "Red Sea flats.",
+        "intro": "Titan triggerfish, GT and bonefish on the fly.\nPristine Sudanese flats from a liveaboard.",
+        "button_label": "Register your interest",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "Fly fish Sudan’s remote Red Sea flats for triggerfish, permit, trevally and other reef species. Temporarily closed."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "Current status",
-            "heading": "Temporarily closed",
-            "text": "<p>This expedition remains visible for reference. Ask the team for updates before making travel plans.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "The flats",
-            "heading": "A varied fly fishery",
-            "text": "<p>The legacy expedition features triggerfish, permit, trevally and other reef species across remote flats.</p>"
+            "label": "Season",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "The format",
-            "heading": "Six fishing days",
-            "text": "<p>The original standard itinerary describes six full fishing days; extended routes were also offered.</p>"
+            "label": "Trip options",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Liveaboard",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Tackle",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "The newest fly destination",
+        "heading": "Probably the best\ntriggerfish in\nthe world.",
+        "text": "<p>Sudan is the newest name in saltwater fly fishing. Our first explorations found pristine flats and probably the best triggerfish fishery in the world, along 650 km of almost uninhabited Red Sea coast.</p><p>GT, bohar snapper and bluefin trevally are common on the fly, with permit, milkfish, bumphead parrotfish, huge bonefish and dogtooth tuna for the most dedicated. Only barbless hooks are allowed.</p>",
+        "image": "shopify://shop_images/wildsea-nubian-flat-01.webp",
+        "image_alt": "A fly angler holding a titan triggerfish on the flats",
+        "caption": "Actual catches from our Sudan expeditions. Fishing results vary.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "Triggerfish, GT, bonefish & milkfish"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "users-round",
+            "text": "One world-class guide per two anglers"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "check",
+            "text": "Barbless hooks only"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Register my interest",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "What you’ll fish for",
+        "heading": "Flats, reef edges and blue water.",
+        "intro": "Offshore, the boat can also tease big GT over the best popping spots on a 14 wt, and dredging for dogtooth is a real option.",
+        "strip_label": "Also in these waters",
+        "strip_text": "Permit · Bonefish · Barracuda · Black-tip shark · Dogtooth tuna · Grouper · Napoleon"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "Titan triggerfish",
+            "kicker": "The flats",
+            "text": "<p>Titan triggerfish are easy to find walking the flats, alongside permit, GT, huge barracuda, black-tip sharks and bonefish.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "GT & reef edge",
+            "kicker": "Bohar snapper & trevally",
+            "text": "<p>Walk the reef’s edge for GT, bohar snapper, bluefin trevally, groupers, Napoleon and mangrove jack. Bring a 12 wt.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Milkfish & parrotfish",
+            "kicker": "Schools on the surface",
+            "text": "<p>Milkfish up to 20 kg feed on the surface in groups of hundreds. Bumphead parrotfish add one more serious challenge.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "When we fish the flats.",
+        "intro": "Zones rotate week by week to reduce fishing pressure.",
+        "note": "Sudan trips are temporarily closed. Register your interest and we’ll contact you when departures reopen."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Spring window",
+            "heading": "March — June",
+            "text": "<p>The main fly fishing window on the Sudanese flats.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Autumn window",
+            "heading": "October",
+            "text": "<p>A second window for fly fishing the flats.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Three ways to fish Sudan",
+        "heading": "Choose your expedition.",
+        "note": "Departures are currently closed. Dates, pricing and package details will be shared when trips reopen.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "The most popular trip",
+            "heading": "Standard trip.",
+            "text": "<p>Six full days of fishing, a different area every day: the best the Nubian Flats have to offer.</p>",
+            "specs": "Fishing | 6 full days\nItinerary | A new area each day\nBase | Liveaboard from Port Sudan",
+            "button_label": "Register interest",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "More time for specific targets",
+            "heading": "Extended trip.",
+            "text": "<p>Nine to 13 days to fish more spots and focus on GT or bonefish, including the best areas for triggerfish.</p>",
+            "specs": "Fishing | 9–13 full days\nFocus | Triggerfish, GT & bonefish\nPricing | Personal quotation",
+            "button_label": "Register interest",
+            "button_target": "booking"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "Remote research vessel",
+            "heading": "Deep South trip.",
+            "text": "<p>Nine to 13 days aboard Don Questo to the most virgin water in Sudan, far offshore near the Eritrean border. The best place in the world for triggerfish.</p>",
+            "specs": "Fishing | 9–13 full days\nRoute | Towards the Eritrean border\nFocus | Triggerfish & reef species",
+            "dark": true,
+            "button_label": "Register interest",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "boats": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your home on the water",
+        "heading": "Built for the\nNorth Sea.\nAt home in Sudan.",
+        "text": "<p>Built to work in the European North Sea, Don Questo has excellent seaworthiness. It can hold station where typical liveaboards would run for shelter, keeping interruptions to the fishing programme to a minimum.</p><p>Comfortable for six guests, with Italian ownership and 25 years of experience in Sudan. Cabins have washbasins with hot and cold water; four showers and five toilets serve the guests.</p>",
+        "image": "shopify://shop_images/wildsea-nubian-flat-04.webp",
+        "image_alt": "The MY Don Questo liveaboard at sea off Sudan",
+        "caption": "MY Don Questo, our mothership for the Deep South.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Boat",
+            "value": "MY Don Questo, ex-North Sea vessel"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Length",
+            "value": "33 metres"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Width",
+            "value": "8 metres"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Speed",
+            "value": "9 knots cruise"
+          }
+        },
+        "spec-5": {
+          "type": "spec",
+          "settings": {
+            "label": "Cabins",
+            "value": "7 double and 1 triple"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4",
+        "spec-5"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "Fish, flats and life on board from our Sudan fly expeditions.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-01.webp",
+            "group": "Catches",
+            "caption": "A titan triggerfish on the fly.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-12.webp",
+            "group": "Catches",
+            "caption": "Another triggerfish from the flats.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-13.webp",
+            "group": "Catches",
+            "caption": "Releasing a triggerfish.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-07.webp",
+            "group": "Catches",
+            "caption": "A group celebrating a trigger.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-09.webp",
+            "group": "Catches",
+            "caption": "A GT in the shallows.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-10.webp",
+            "group": "Catches",
+            "caption": "A GT and its angler.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-11.webp",
+            "group": "Catches",
+            "caption": "A big bonefish.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-08.webp",
+            "group": "Catches",
+            "caption": "A grouper on the fly.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-14.webp",
+            "group": "The flats",
+            "caption": "The Sudanese flats from above.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-03.webp",
+            "group": "The flats",
+            "caption": "A reef, a lagoon and the liveaboard.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Flat.webp",
+            "group": "The flats",
+            "caption": "Guide and angler on the beach.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/Wild_Sea_Expedition_Sudan_Nubian_Flat_9d063e49-1656-4692-9029-7fba73eca0ff.webp",
+            "group": "The flats",
+            "caption": "Fly reel ready.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-04.webp",
+            "group": "On board",
+            "caption": "MY Don Questo at sea.",
+            "featured": false
+          }
+        },
+        "photo-14": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-06.webp",
+            "group": "On board",
+            "caption": "Don Questo from above.",
+            "featured": false
+          }
+        },
+        "photo-15": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-05.webp",
+            "group": "On board",
+            "caption": "The mothership with dolphins.",
+            "featured": false
+          }
+        },
+        "photo-16": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-nubian-flat-02.webp",
+            "group": "On board",
+            "caption": "A schooner at sunset.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13",
+        "photo-14",
+        "photo-15",
+        "photo-16"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Fly tackle for the flats.",
+        "intro": "Bring backup #9–10 and #12 rods, plus spare floating lines. The right flies, tied correctly, make a big difference.",
+        "callout_text": "Want help with your fly selection? Our guides can check your setup and recommend expedition-ready gear.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Bonefish & triggerfish",
+            "heading": "9 weight",
+            "specs": "Rod | 9 ft #9\nReel | Saltwater disc drag · 200 m+ 60 lb braid\nLine | Tropical weight-forward floating\nFlies | Spawning Shrimp, Velcro Crab, Avalon Shrimp"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Parrotfish, triggers & milkfish",
+            "heading": "10 weight",
+            "specs": "Rod | 9 ft #10\nReel | 200 m+ 60 lb braid\nLeaders | 9 ft 22 lb saltwater leaders\nTippet | 17 lb fluorocarbon"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "GT, bluefin & reef species",
+            "heading": "12 weight",
+            "specs": "Rod | 9 ft #12\nReel | 200 m+ 80 lb braid\nBite tippet | 130–150 lb soft mono\nFlies | GT Brush Fly, Poodle, NYAP popper 6/0"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "Your personal quotation confirms the final itinerary, price, accommodation and all inclusions before booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "Double-cabin accommodation on MY Don Questo, full board\nCruise from and back to Port Sudan\nAll land transportation\nMineral water, tea, coffee and juice",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "Visa\nSoft and alcoholic drinks\nInternational flights\nTips and personal expenses",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "Can I book this trip now?",
+            "answer": "<p>Not at the moment. Sudan expeditions are temporarily closed. Register your interest and our team will contact you as soon as departures reopen.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Port Sudan?",
+            "answer": "<p>The expedition starts and ends in Port Sudan. The original itinerary recommends Ethiopian Airlines via Addis Ababa; our team helps find the best flight for your departure once trips reopen.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "What about the visa?",
+            "answer": "<p>We arrange the tourist visa with a copy of your passport by email. Your passport must be valid for at least six months and contain no Israeli visas. Allow about one month, so send your passport as soon as you book. No vaccinations are required.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "What about safety and travel advice?",
+            "answer": "<p>Departures stay closed until conditions allow. Before any trip reopens, our team reviews current travel advice. Travel, medical and evacuation insurance are required, and fishing guides are trained in emergency first response.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Follow future expeditions.",
-        "text": "This trip is temporarily closed. Contact our team for future updates.",
-        "link_label": "Ask for updates",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Flat%20expedition"
+        "kicker": "Temporarily closed",
+        "heading": "Be first back\nto the Nubian Flats.",
+        "text": "Sudan departures are paused. Leave your details and we’ll contact you when trips reopen.",
+        "primary_label": "Register your interest",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Nubian Flat · Temporarily closed",
+        "summary": "6–13 fishing days · Liveaboard · Fly fishing",
+        "brochure_label": "Brochure",
+        "book_label": "Register interest"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "boats",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "booking"
   ]
 }

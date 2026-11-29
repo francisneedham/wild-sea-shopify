@@ -1,0 +1,28 @@
+{
+  "data": {
+    "blogs": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Blog/93220733041",
+          "handle": "news",
+          "title": "News"
+        }
+      ],
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": "eyJsYXN0X2lkIjo5MzIyMDczMzA0MSwibGFzdF92YWx1ZSI6IjIwMjYtMDktMTggMTQ6Mzg6MTMuMDAwMDAwIn0="
+      }
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 2,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1998,
+        "restoreRate": 100
+      }
+    }
+  }
+}

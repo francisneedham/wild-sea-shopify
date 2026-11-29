@@ -1,11 +1,23 @@
 {
+  "_carousel-DkUMWrtw.js": {
+    "file": "carousel-DkUMWrtw.js",
+    "name": "carousel"
+  },
   "_cart-CJ1s7jCL.js": {
     "file": "cart-CJ1s7jCL.js",
     "name": "cart"
   },
+  "_icons-CfRfRqSA.js": {
+    "file": "icons-CfRfRqSA.js",
+    "name": "icons"
+  },
   "_predictive-search-BaOVEtKD.js": {
     "file": "predictive-search-BaOVEtKD.js",
     "name": "predictive-search"
+  },
+  "_ready-Dtx5ZVyj.js": {
+    "file": "ready-Dtx5ZVyj.js",
+    "name": "ready"
   },
   "_section-rendering-BXMoU-lw.js": {
     "file": "section-rendering-BXMoU-lw.js",
@@ -16,7 +28,7 @@
     "name": "variant-picker"
   },
   "frontend/entrypoints/css/main.css": {
-    "file": "main-CVDnXPFx.css",
+    "file": "main-DJ7dZJqt.css",
     "name": "main.css",
     "names": [
       "main.css"
@@ -43,11 +55,12 @@
     "isEntry": true
   },
   "frontend/entrypoints/ts/cart.ts": {
-    "file": "cart-CHNvw6oo.js",
+    "file": "cart-DCzlNujD.js",
     "name": "cart.ts",
     "src": "frontend/entrypoints/ts/cart.ts",
     "isEntry": true,
     "imports": [
+      "_ready-Dtx5ZVyj.js",
       "_cart-CJ1s7jCL.js",
       "_section-rendering-BXMoU-lw.js"
     ]
@@ -63,11 +76,13 @@
     ]
   },
   "frontend/entrypoints/ts/collection.ts": {
-    "file": "collection-DDpsJAxL.js",
+    "file": "collection-Cp8VV4_7.js",
     "name": "collection.ts",
     "src": "frontend/entrypoints/ts/collection.ts",
     "isEntry": true,
     "imports": [
+      "_icons-CfRfRqSA.js",
+      "_ready-Dtx5ZVyj.js",
       "_variant-picker-EOvOpecd.js",
       "_cart-CJ1s7jCL.js",
       "_section-rendering-BXMoU-lw.js"
@@ -80,16 +95,28 @@
     "isEntry": true
   },
   "frontend/entrypoints/ts/index.ts": {
-    "file": "index-BvRk9kiK.js",
+    "file": "index-ANB0H5bd.js",
     "name": "index.ts",
     "src": "frontend/entrypoints/ts/index.ts",
-    "isEntry": true
+    "isEntry": true,
+    "imports": [
+      "_ready-Dtx5ZVyj.js"
+    ]
   },
   "frontend/entrypoints/ts/list-collections.ts": {
     "file": "list-collections-BvRk9kiK.js",
     "name": "list-collections.ts",
     "src": "frontend/entrypoints/ts/list-collections.ts",
     "isEntry": true
+  },
+  "frontend/entrypoints/ts/metaobject.ts": {
+    "file": "metaobject-UkmAh7Vr.js",
+    "name": "metaobject.ts",
+    "src": "frontend/entrypoints/ts/metaobject.ts",
+    "isEntry": true,
+    "imports": [
+      "_ready-Dtx5ZVyj.js"
+    ]
   },
   "frontend/entrypoints/ts/page.ts": {
     "file": "page-BvRk9kiK.js",
@@ -104,21 +131,24 @@
     "isEntry": true
   },
   "frontend/entrypoints/ts/product.ts": {
-    "file": "product-DnxS_oyC.js",
+    "file": "product-CYtfdT8J.js",
     "name": "product.ts",
     "src": "frontend/entrypoints/ts/product.ts",
     "isEntry": true,
     "imports": [
+      "_carousel-DkUMWrtw.js",
+      "_ready-Dtx5ZVyj.js",
       "_variant-picker-EOvOpecd.js",
       "_cart-CJ1s7jCL.js"
     ]
   },
   "frontend/entrypoints/ts/search.ts": {
-    "file": "search-Bu8f6gNa.js",
+    "file": "search-ISsYuibA.js",
     "name": "search.ts",
     "src": "frontend/entrypoints/ts/search.ts",
     "isEntry": true,
     "imports": [
+      "_ready-Dtx5ZVyj.js",
       "_section-rendering-BXMoU-lw.js",
       "_predictive-search-BaOVEtKD.js"
     ]
@@ -134,13 +164,25 @@
     ]
   },
   "frontend/entrypoints/ts/theme.ts": {
-    "file": "theme-VYCQ8i-o.js",
+    "file": "theme-D5wQqrVi.js",
     "name": "theme.ts",
     "src": "frontend/entrypoints/ts/theme.ts",
     "isEntry": true,
+    "imports": [
+      "_icons-CfRfRqSA.js",
+      "_ready-Dtx5ZVyj.js"
+    ],
     "dynamicImports": [
+      "frontend/entrypoints/ts/utils/slideshow.ts",
+      "_carousel-DkUMWrtw.js",
       "frontend/entrypoints/ts/cart/drawer.ts",
       "frontend/entrypoints/ts/search/drawer.ts"
     ]
+  },
+  "frontend/entrypoints/ts/utils/slideshow.ts": {
+    "file": "slideshow-CBedc3Yc.js",
+    "name": "slideshow",
+    "src": "frontend/entrypoints/ts/utils/slideshow.ts",
+    "isDynamicEntry": true
   }
 }

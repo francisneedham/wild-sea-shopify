@@ -1,0 +1,69 @@
+{
+  "id": "gid://shopify/Menu/231671922801",
+  "title": "Main menu",
+  "items": [
+    {
+      "id": "gid://shopify/MenuItem/647181074545",
+      "title": "Destinations",
+      "type": "PAGE",
+      "url": "/pages/destinations",
+      "resourceId": "gid://shopify/Page/162994716785",
+      "tags": [],
+      "items": []
+    },
+    {
+      "id": "gid://shopify/MenuItem/553595142257",
+      "title": "Shop",
+      "type": "CATALOG",
+      "url": "/collections/all",
+      "resourceId": null,
+      "tags": [],
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/647183237233",
+          "title": "Lures",
+          "type": "COLLECTION",
+          "url": "/collections/lures",
+          "resourceId": "gid://shopify/Collection/513350434929",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/647183663217",
+          "title": "Rods",
+          "type": "COLLECTION",
+          "url": "/collections/rods",
+          "resourceId": "gid://shopify/Collection/513350533233",
+          "tags": [],
+          "items": []
+        },
+        {
+          "id": "gid://shopify/MenuItem/647183695985",
+          "title": "Clothing",
+          "type": "COLLECTION",
+          "url": "/collections/clothing",
+          "resourceId": "gid://shopify/Collection/513350566001",
+          "tags": [],
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/MenuItem/553595175025",
+      "title": "News",
+      "type": "BLOG",
+      "resourceId": "gid://shopify/Blog/93220733041",
+      "tags": [],
+      "items": []
+    },
+    {
+      "id": "gid://shopify/MenuItem/647181566065",
+      "title": "About",
+      "type": "PAGE",
+      "url": "/pages/contact",
+      "resourceId": "gid://shopify/Page/112960503921",
+      "tags": [],
+      "items": []
+    }
+  ]
+}

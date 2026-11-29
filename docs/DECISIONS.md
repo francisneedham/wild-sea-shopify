@@ -50,6 +50,7 @@ Record consequential decisions with date, status, context, rationale, and relate
 - Date: 2026-10-25
 - Status: accepted; explicit user instruction.
 - Decision: user performs frontend checks. Agent runs appropriate static validation/build checks and records user QA findings; browser/visual/Theme Editor checks require a new user request.
+- Amended 2026-10-25: user asked the agent to check pages in Chrome at `127.0.0.1:9292`; agent desktop checks are now part of validation. Mobile and Theme Editor QA stay with the user.
 - Related: FND-001, QA-001; [HANDOFF.md](HANDOFF.md).
 
 ## DEC-005 — Type scale floor and global gutter
@@ -78,7 +79,7 @@ Record consequential decisions with date, status, context, rationale, and relate
 ## DEC-008 — Rod specification ownership
 
 - Date: 2026-10-25
-- Status: implemented.
+- Status: superseded by DEC-ROD-FILTER and DEC-ROD-CAST-CLEANUP.
 - Decision: store rod numeric specs as typed PRODUCT metafields when a product represents one rod model. Store model-specific specs as PRODUCTVARIANT metafields for Orquestra 759/7106, which is one product with two `Size` variants. Keep shared origin on PRODUCT.
 - Rationale: one product-level numeric value cannot truthfully represent both Orquestra models. Keep conflicting or approximate source values blank rather than inventing an exact filter value.
 - Related: SPEC-001; [PRODUCT-CONTENT-MODEL.md](PRODUCT-CONTENT-MODEL.md).
@@ -90,3 +91,25 @@ Record consequential decisions with date, status, context, rationale, and relate
 - Decision: preserve legacy Color option labels; assign each Color variant one merchant-owned color-family metaobject through `specs.color_family`. A single explicit hue maps to its color family. Named and mixed-color patterns map to one `Pattern / Natural` family, per merchant choice.
 - Rationale: 126 raw option labels are too many for a useful filter; a variant metaobject-reference filter supplies stable labels and native swatch colors. Theme uses a gradient for the pattern group, which has no literal hue.
 - Related: COLOR-001; [COLOR-GROUPING.md](COLOR-GROUPING.md).
+
+## DEC-010 — Motion stack and scroll performance
+
+- Date: 2026-10-25
+- Status: accepted; user pointed to anonima-fe as the reference.
+- Decision: GSAP (ScrollTrigger, SplitText) with Lenis on the GSAP ticker. Hidden reveal states are set by JS only. No `backdrop-filter` on elements that sit over moving content (header, booking bar, category bar); parallax tweens the image transform, not CSS variables.
+- Rationale: matches the agency's other build; measured stutter came from blur recomputed over parallax.
+- Related: MOTION-001, HEADER-001.
+
+## DEC-011 — Destination calls to action resolve from the metaobject
+
+- Date: 2026-10-25
+- Status: accepted (implementation); real targets pending from the merchant.
+- Decision: every destination button with an empty link uses the destination's `booking_url` or `brochure_url` metaobject field, so links are set once per destination. Current values are mailto placeholders because legacy forms ran on Netlify.
+- Related: DEST-001, MIG-001.
+
+## DEC-012 — About is a native page composed in the Theme Editor
+
+- Date: 2026-10-25
+- Status: accepted; explicit user request.
+- Decision: `/pages/about` is a Shopify Page with an empty body and the `about` template; all content lives in reusable sections (page hero/slideshow, editorial, statement, team, partners). Team bios open in a modal rather than separate pages (user judged pages excessive). Images live in Shopify Files.
+- Related: ABOUT-001.

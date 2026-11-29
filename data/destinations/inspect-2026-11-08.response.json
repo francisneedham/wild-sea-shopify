@@ -1,0 +1,865 @@
+{
+  "data": {
+    "metaobjectDefinitions": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MetaobjectDefinition/26319552625",
+          "name": "Knowledge Base Facts",
+          "type": "shopify--knowledge-base-fact",
+          "displayNameKey": "title",
+          "fieldDefinitions": [
+            {
+              "key": "external_id",
+              "name": "External ID",
+              "type": {
+                "name": "id"
+              },
+              "required": false
+            },
+            {
+              "key": "published",
+              "name": "Published",
+              "type": {
+                "name": "boolean"
+              },
+              "required": true
+            },
+            {
+              "key": "category",
+              "name": "Category",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "source",
+              "name": "Source",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "title",
+              "name": "Title",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": true
+            },
+            {
+              "key": "value_string",
+              "name": "Value String",
+              "type": {
+                "name": "multi_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "value_string_list",
+              "name": "Value String List",
+              "type": {
+                "name": "list.single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "value_boolean",
+              "name": "Value Boolean",
+              "type": {
+                "name": "boolean"
+              },
+              "required": false
+            },
+            {
+              "key": "value_number",
+              "name": "Value Number",
+              "type": {
+                "name": "number_decimal"
+              },
+              "required": false
+            },
+            {
+              "key": "value_reference",
+              "name": "Value Reference",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "references",
+              "name": "References",
+              "type": {
+                "name": "list.single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_value_string",
+              "name": "Suggested Value String",
+              "type": {
+                "name": "multi_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_value_string_list",
+              "name": "Suggested Value String List",
+              "type": {
+                "name": "list.single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_value_boolean",
+              "name": "Suggested Value Boolean",
+              "type": {
+                "name": "boolean"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_value_number",
+              "name": "Suggested Value Number",
+              "type": {
+                "name": "number_decimal"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_value_reference",
+              "name": "Suggested Value Reference",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "suggested_references",
+              "name": "Suggested References",
+              "type": {
+                "name": "list.single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "suggestion_state",
+              "name": "Suggestion State",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            }
+          ],
+          "capabilities": {
+            "onlineStore": {
+              "enabled": false,
+              "data": null
+            },
+            "renderable": {
+              "enabled": false,
+              "data": null
+            },
+            "publishable": {
+              "enabled": false
+            }
+          },
+          "access": {
+            "storefront": "NONE"
+          }
+        },
+        {
+          "id": "gid://shopify/MetaobjectDefinition/37090918513",
+          "name": "Destinations",
+          "type": "destinations",
+          "displayNameKey": "title",
+          "fieldDefinitions": [
+            {
+              "key": "title",
+              "name": "title",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "caption",
+              "name": "caption",
+              "type": {
+                "name": "multi_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "season",
+              "name": "season",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "fishing_days",
+              "name": "fishing days",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "on_the_water",
+              "name": "on the water",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "target_species",
+              "name": "target species",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "listing_image",
+              "name": "Listing image",
+              "type": {
+                "name": "file_reference"
+              },
+              "required": false
+            },
+            {
+              "key": "region",
+              "name": "Region",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "technique",
+              "name": "Technique",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "status",
+              "name": "Status",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": false
+            },
+            {
+              "key": "booking_url",
+              "name": "Booking URL",
+              "type": {
+                "name": "url"
+              },
+              "required": false
+            },
+            {
+              "key": "brochure_url",
+              "name": "Brochure URL",
+              "type": {
+                "name": "url"
+              },
+              "required": false
+            }
+          ],
+          "capabilities": {
+            "onlineStore": {
+              "enabled": true,
+              "data": {
+                "urlHandle": "destinations"
+              }
+            },
+            "renderable": {
+              "enabled": true,
+              "data": {
+                "metaTitleKey": "title",
+                "metaDescriptionKey": "caption"
+              }
+            },
+            "publishable": {
+              "enabled": true
+            }
+          },
+          "access": {
+            "storefront": "PUBLIC_READ"
+          }
+        },
+        {
+          "id": "gid://shopify/MetaobjectDefinition/37092458609",
+          "name": "Travel slot",
+          "type": "travel_slot",
+          "displayNameKey": "available_slots",
+          "fieldDefinitions": [
+            {
+              "key": "dates",
+              "name": "dates",
+              "type": {
+                "name": "list.date"
+              },
+              "required": false
+            },
+            {
+              "key": "available_slots",
+              "name": "available slots",
+              "type": {
+                "name": "number_integer"
+              },
+              "required": false
+            }
+          ],
+          "capabilities": {
+            "onlineStore": {
+              "enabled": false,
+              "data": null
+            },
+            "renderable": {
+              "enabled": false,
+              "data": null
+            },
+            "publishable": {
+              "enabled": true
+            }
+          },
+          "access": {
+            "storefront": "PUBLIC_READ"
+          }
+        },
+        {
+          "id": "gid://shopify/MetaobjectDefinition/37648040049",
+          "name": "Color family",
+          "type": "wildsea_color_family",
+          "displayNameKey": "label",
+          "fieldDefinitions": [
+            {
+              "key": "label",
+              "name": "Label",
+              "type": {
+                "name": "single_line_text_field"
+              },
+              "required": true
+            },
+            {
+              "key": "swatch_color",
+              "name": "Swatch color",
+              "type": {
+                "name": "color"
+              },
+              "required": false
+            }
+          ],
+          "capabilities": {
+            "onlineStore": {
+              "enabled": false,
+              "data": null
+            },
+            "renderable": {
+              "enabled": false,
+              "data": null
+            },
+            "publishable": {
+              "enabled": false
+            }
+          },
+          "access": {
+            "storefront": "PUBLIC_READ"
+          }
+        }
+      ]
+    },
+    "metaobjects": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Metaobject/650226630769",
+          "handle": "socotra-fishing",
+          "displayName": "Socotra",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Socotra",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Wild coastlines. Powerful currents. Extraordinary giant trevally. Discover a fishing expedition unlike anywhere else.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": "Oct–Nov / Mar–Apr",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": "6 full days · Standard trip",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "4 anglers · 2 boats",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Giant trevally · Popping",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288823156849",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Yemen · Indian Ocean",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Popping & jigging",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "available",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20fishing%20trip%20enquiry",
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20brochure%20request",
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650324279409",
+          "handle": "djibouti-popping",
+          "displayName": "Djibouti",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Djibouti",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Fish strong currents where the Red Sea meets the Gulf of Aden. Explore GT popping, jigging and shore fishing around Djibouti’s remote islands and reefs.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": null,
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": "8 full fishing days",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Liveaboard & shore fishing",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Giant trevally",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939384945",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Djibouti · Gulf of Aden",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Popping & jigging",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "available",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650324443249",
+          "handle": "gabon-fishing-adventure",
+          "displayName": "Gabon",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Gabon",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Where rainforest meets ocean, fish the beaches and estuary around Loango National Park for tarpon, threadfin, jacks and other coastal species.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": "October–April",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": null,
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Beach & estuary",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Tarpon, threadfin & jacks",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939417713",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Gabon · Atlantic Ocean",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Beach & estuary casting",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "available",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650324607089",
+          "handle": "los-roques",
+          "displayName": "Los Roques",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Los Roques",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Wade clear Caribbean flats for bonefish, permit and tarpon across the islands and cays of the Los Roques Archipelago.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": "Year-round",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": "6 full fishing days",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Wading & guided boat trips",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Bonefish, permit & tarpon",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939450481",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Venezuela · Caribbean Sea",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Fly fishing",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "available",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650324738161",
+          "handle": "socotra-fly-fishing",
+          "displayName": "Socotra Fly Fishing",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Socotra Fly Fishing",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Explore Socotra’s Indian Ocean shores with a fly rod, from trevally and bonefish to permit, triggerfish and reef species.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": "October / March–April",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": null,
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Small guided groups",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Trevally & reef species",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939483249",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Yemen · Indian Ocean",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Fly fishing",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "available",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650324869233",
+          "handle": "nubian-reef",
+          "displayName": "Nubian Reef",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Nubian Reef",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "A Red Sea liveaboard expedition through remote Sudanese reefs for giant trevally, dogtooth tuna and other reef and pelagic species. Temporarily closed.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": null,
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": "6 full fishing days",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Liveaboard",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Giant trevally & dogtooth tuna",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939516017",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Sudan · Red Sea",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Popping & jigging",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "closed",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Metaobject/650325033073",
+          "handle": "nubian-flat",
+          "displayName": "Nubian Flat",
+          "fields": [
+            {
+              "key": "title",
+              "value": "Nubian Flat",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "caption",
+              "value": "Fly fish Sudan’s remote Red Sea flats for triggerfish, permit, trevally and other reef species. Temporarily closed.",
+              "type": "multi_line_text_field"
+            },
+            {
+              "key": "season",
+              "value": null,
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "fishing_days",
+              "value": "6 full fishing days",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "on_the_water",
+              "value": "Liveaboard & flats",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "target_species",
+              "value": "Triggerfish & permit",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "listing_image",
+              "value": "gid://shopify/MediaImage/46288939548785",
+              "type": "file_reference"
+            },
+            {
+              "key": "region",
+              "value": "Sudan · Red Sea",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "technique",
+              "value": "Fly fishing",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "status",
+              "value": "closed",
+              "type": "single_line_text_field"
+            },
+            {
+              "key": "booking_url",
+              "value": null,
+              "type": "url"
+            },
+            {
+              "key": "brochure_url",
+              "value": null,
+              "type": "url"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 84,
+      "actualQueryCost": 19,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1981,
+        "restoreRate": 100
+      }
+    }
+  }
+}

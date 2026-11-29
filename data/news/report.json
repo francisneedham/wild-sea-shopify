@@ -1,0 +1,153 @@
+{
+  "store": "wild-sea-expeditions-fvadj9fv.myshopify.com",
+  "blog": {
+    "id": "gid://shopify/Blog/93220733041",
+    "handle": "news",
+    "title": "News"
+  },
+  "sourceHash": "6f59d3521c85fd22b9437c6e491732199df7bbf9c68e461943c137987d3407e0",
+  "verifiedAt": "2026-11-08T17:02:28.536Z",
+  "available": 20,
+  "created": 20,
+  "preservedExisting": 0,
+  "photos": 416,
+  "missingArticleUrls": [
+    "/en/news/tarpon-threadfin-amp-trevally-gabon-group-1-kicks-off-2025-with-a-bang",
+    "/en/news/djibouti-week-number-5",
+    "/en/news/new-djibouti-spring-week",
+    "/en/news/2026-spring-djibouti-season",
+    "/en/news/djibouti-spring-season-2025-second-week",
+    "/en/news/djibouti-spring-season-2025-first-week",
+    "/en/news/sudan-is-open-by-robert-pljuscec",
+    "/en/news/welcome-to-paradise-by-pl-severin-btnesnbsp",
+    "/en/news/socotra-october-season-extreme-itinerary-no2",
+    "/en/news/socotra-october-season-extreme-itinerary-no1",
+    "/en/news/djibouti-october-season-2024-first-week",
+    "/en/news/socotra-october-season-standard-itinerary",
+    "/en/news/the-exploration-of-djibuti",
+    "/en/news/perspective-where-are-we-again",
+    "/en/news/djibouti-october-season-2024-second-week"
+  ],
+  "articles": [
+    {
+      "id": "gid://shopify/Article/635027095665",
+      "handle": "djibouti-a-week-of-shore-fishing-amp-explosive-gt-action",
+      "title": "Djibouti: A Week of Shore Fishing & Explosive GT Action",
+      "publishedAt": "2026-11-05T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027128433",
+      "handle": "samha-premium-trip-a-week-of-fishing-variety-sailfish-and-giant-trevally",
+      "title": "Samha Premium Trip: A Week of Fishing Variety, Sailfish and Giant Trevally",
+      "publishedAt": "2026-10-22T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027161201",
+      "handle": "djibouti-autumn-fishing-report-non-stop-action-in-the-currents",
+      "title": "Djibouti Autumn Fishing Report: Non-Stop Action in the Currents",
+      "publishedAt": "2026-10-21T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027193969",
+      "handle": "protecting-socotra-through-responsible-tourism-supporting-communities-conserving-nature-and-building-a-sustainable-future",
+      "title": "Protecting Socotra Through Responsible Tourism: Supporting Communities, Conserving Nature, and Building a Sustainable Future.",
+      "publishedAt": "2026-06-11T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027226737",
+      "handle": "standing-on-the-edge-giant-gts-from-the-rocks-of-socotra",
+      "title": "Standing on the Edge: Giant GTs from the Rocks of Socotra",
+      "publishedAt": "2026-06-04T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027259505",
+      "handle": "socotra-uncovered-new-frontiers-in-fly-fishing",
+      "title": "Socotra Uncovered: New Frontiers in Fly Fishing",
+      "publishedAt": "2026-06-04T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027292273",
+      "handle": "the-final-chapter-of-our-djibouti-spring-season",
+      "title": "The Final Chapter of Our Djibouti 2026 Spring Season",
+      "publishedAt": "2026-05-20T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027325041",
+      "handle": "week-6-djibouti-2026-spring-season",
+      "title": "Week 6, Djibouti 2026 Spring Season.",
+      "publishedAt": "2026-05-04T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027357809",
+      "handle": "week-5-in-djibouti-when-the-ocean-goes-quiet",
+      "title": "Week 5 in Djibouti",
+      "publishedAt": "2026-04-24T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027390577",
+      "handle": "new-week-new-djibouti-adventure",
+      "title": "New Week, New Djibouti Adventure!",
+      "publishedAt": "2026-04-16T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027423345",
+      "handle": "djibouti-spring-season-2026-new-week",
+      "title": "Djibouti Spring Season 2026 – New Week",
+      "publishedAt": "2026-04-10T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027456113",
+      "handle": "djibouti-spring-season-start",
+      "title": "Djibouti Spring Season – Start.",
+      "publishedAt": "2026-04-01T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027488881",
+      "handle": "gabon-season-opener-week-3-fishing-report-1",
+      "title": "Gabon Season Opener: Week 3 Fishing Report",
+      "publishedAt": "2026-01-20T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027521649",
+      "handle": "gabon-season-opener-week-3-fishing-report",
+      "title": "Gabon Season Opener: Week 2 Fishing Report",
+      "publishedAt": "2026-01-06T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027554417",
+      "handle": "gabon-season-opener-week-1-fishing-report",
+      "title": "Gabon Season Opener: Week 1 Fishing Report",
+      "publishedAt": "2025-11-16T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027587185",
+      "handle": "djibouti-season-finale-a-perfect-ending",
+      "title": "Djibouti Season Finale: A Perfect Ending",
+      "publishedAt": "2025-11-10T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027619953",
+      "handle": "djibouti-autumn-season-week-two-report",
+      "title": "Djibouti Autumn Season – Week Two Report.",
+      "publishedAt": "2025-10-28T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027652721",
+      "handle": "djibouti-season-opener-autumn-2025-first-trip-report",
+      "title": "Djibouti Season Opener: Autumn 2025, First Trip Report",
+      "publishedAt": "2025-10-21T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027685489",
+      "handle": "los-roques-trip-with-my-best-friend",
+      "title": "Tides, Tales, and Friendship: Our Fishing Trip to Los Roques.",
+      "publishedAt": "2025-09-12T12:00:00Z"
+    },
+    {
+      "id": "gid://shopify/Article/635027718257",
+      "handle": "djibouti-trip-number-6",
+      "title": "Djibouti Trip Number 6",
+      "publishedAt": "2025-06-26T12:00:00Z"
+    }
+  ]
+}

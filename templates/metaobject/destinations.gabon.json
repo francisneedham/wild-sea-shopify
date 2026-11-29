@@ -3,67 +3,723 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/wildsea-gabon-01.webp",
+        "image_alt": "An angler casting into the surf at sunset in Gabon",
         "kicker": "Guided fishing expedition",
-        "tagline": "The wild Atlantic.",
-        "intro": "Rainforest, surf and a coastline shaped by tides. Discover Gabon’s demanding beach and estuary fishing.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "tagline": "Tarpon in the surf.",
+        "intro": "Where rainforest meets ocean.\nFish the beaches and estuary of Loango National Park.",
+        "button_label": "Book your fishing trip",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "Where rainforest meets ocean, fish the beaches and estuary around Loango National Park for tarpon, threadfin, jacks and other coastal species."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "The setting",
-            "heading": "Loango National Park",
-            "text": "<p>Wild coast and estuary water make Loango a distinctive place to fish and explore.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "The fishing",
-            "heading": "Tarpon and coastal species",
-            "text": "<p>Target tarpon, threadfin, jacks, kob and barracuda from the beach and nearby waters.</p>"
+            "label": "Seasons",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "The season",
-            "heading": "October to April",
-            "text": "<p>The legacy expedition lists October through April as the fishing season, with a peak window for large tarpon from mid-November to late January.</p>"
+            "label": "Trip options",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Lodge",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Equipment",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "Loango National Park",
+        "heading": "Fish barefoot\nfor fish over\n100 kg.",
+        "text": "<p>In Gabon you chase fish over 100 kg barefoot on the beach, especially at sunset and through the night. Conditions change with the weather, the tides and the shape of the estuary. It takes some fitness and skill with long rods in the surf, and that is what makes it unforgettable.</p><p>Loango is renowned for tarpon. Elephants walk the beach, hippos play in the surf, and more than 10% of Gabon’s marine territory is protected. Tourism is still undeveloped: a rare, untamed tropical coast.</p>",
+        "image": "shopify://shop_images/wildsea-gabon-04.webp",
+        "image_alt": "An angler holding a tarpon in the surf at night",
+        "caption": "Actual catches from our Gabon trips. Fishing results vary.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "Tarpon, threadfin, cubera & jacks"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "waves-horizontal",
+            "text": "Surf casting from the beach, day & night"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "compass",
+            "text": "Lodge 100 m from the fishing"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Plan my fishing trip",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "What you’ll fish for",
+        "heading": "Surf, lagoon and mangrove.",
+        "intro": "Beach, estuary and lagoon fishing around the river mouth. The right lures and long casts make the difference.",
+        "strip_label": "Common catches",
+        "strip_text": "Tarpon · Threadfin · Jacks · Cubera snapper · Kob · Barracuda"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "Heavy spinning",
+            "kicker": "Tarpon, threadfin & cubera",
+            "text": "<p>Long rods and long casts into the waves from the beach, at sunset and overnight. Less brutal than GT popping, but it rewards perseverance with real trophy fish.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "Light jigging",
+            "kicker": "Lagoon variety",
+            "text": "<p>Small 30–80 g jigs in the river lagoon for large threadfin, powerful jacks and cubera. Tons of action and a big variety of species.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Light casting",
+            "kicker": "Mangroves & topwater",
+            "text": "<p>Light rods in the mangroves for snapper, small jacks and barracuda, plus topwater poppers and walk-the-dog lures in the lagoon.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "Choose your fishing window.",
+        "intro": "The season unfolds from October to April, with a statistical peak for big tarpon.",
+        "note": "Conditions change with the weather, the tides and the shape of the estuary. Exact departures are confirmed by our team."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Fishing season",
+            "heading": "October — April",
+            "text": "<p>The full beach and estuary season for the whole range of species.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Big tarpon peak",
+            "heading": "Mid-November — January",
+            "text": "<p>Tarpon are present all year, but these weeks bring the most encounters with big fish.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Two ways to fish Gabon",
+        "heading": "Choose your trip length.",
+        "note": "Trip pricing, confirmed departures and package details are supplied personally. Choose a preferred window in the enquiry form.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "The classic Loango trip",
+            "heading": "Six-day trip.",
+            "text": "<p>Six days and six nights at the lodge on the river mouth, fishing the beach, estuary and lagoon.</p>",
+            "specs": "Duration | 6 days, 6 nights\nLodge | On the river mouth\nFishing | Beach, estuary & lagoon\nLibreville | 1 hotel night included",
+            "button_label": "Enquire about six days",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "More time for trophies",
+            "heading": "Eight-day trip.",
+            "text": "<p>Two extra days to work the tides and target big tarpon. Longer trips are quoted on request.</p>",
+            "specs": "Duration | 8 days, 8 nights\nFocus | Trophy tarpon & threadfin\nExtended trips | On request\nPricing | Personal quotation",
+            "dark": true,
+            "button_label": "Build my Gabon trip",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "lodge": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your lodge on the river mouth",
+        "heading": "Eco-lodge comfort.\nFishing at\nthe doorstep.",
+        "text": "<p>Air-conditioned bungalows with private showers and toilets offer a cool, restful base after the surf. Laundry is handled with an eco-conscious approach, part of our commitment to responsible tourism.</p><p>A talented chef prepares meals from the finest local ingredients, so you are full and rested for the next session. From the bar, watch the river meet the ocean.</p>",
+        "image": "shopify://shop_images/wildsea-gabon-05.webp",
+        "image_alt": "The Gabon lodge raised among the trees at dusk",
+        "caption": "Eco-friendly comfort beside the river mouth.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Rooms",
+            "value": "Air-conditioned double bungalows"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Bathroom",
+            "value": "Private shower and toilet"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Meals",
+            "value": "Full board, chef-prepared"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Location",
+            "value": "About 100 m from the fishing"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4"
+      ]
+    },
+    "travel": {
+      "type": "destination-editorial",
+      "settings": {
+        "background": "none",
+        "flush_top": true,
+        "kicker": "Getting there",
+        "heading": "Libreville.\nPort Gentil.\nLoango.",
+        "text": "<p>Fly Turkish Airlines or Air France to Libreville. Our team meets you at the airport and takes you to the hotel for one night.</p><p>The next day you take a short domestic flight to Port Gentil, then a scenic road transfer to the lodge on the river mouth.</p>",
+        "image": "shopify://shop_images/wildsea-gabon-08.webp",
+        "image_alt": "Aerial view of the river and forest near Loango",
+        "caption": "From Libreville to the river mouth in two short hops.",
+        "reverse": true
+      },
+      "blocks": {
+        "button-1": {
+          "type": "button",
+          "settings": {
+            "label": "Get the full trip details",
+            "target": "brochure",
+            "style": "text",
+            "icon": "download"
+          }
+        }
+      },
+      "block_order": [
+        "button-1"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "Catches, beaches and lodge life from our Gabon trips.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-04.webp",
+            "group": "Catches",
+            "caption": "A tarpon in the surf at night.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-02.webp",
+            "group": "Catches",
+            "caption": "A threadfin from the beach at dusk.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-03.webp",
+            "group": "Catches",
+            "caption": "Shared joy over a big threadfin.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-09.webp",
+            "group": "Catches",
+            "caption": "A cubera snapper after dark.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-10.webp",
+            "group": "Catches",
+            "caption": "Cubera snapper on the beach.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-11.jpg",
+            "group": "Catches",
+            "caption": "Another powerful cubera.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-12.webp",
+            "group": "Catches",
+            "caption": "A threadfin in the shallows.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-14.webp",
+            "group": "Catches",
+            "caption": "A kob from the surf.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-13.webp",
+            "group": "Catches",
+            "caption": "A guitarfish on the sand.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-01.webp",
+            "group": "Beach & estuary",
+            "caption": "Casting into the sunset.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-16.webp",
+            "group": "Beach & estuary",
+            "caption": "Fighting a fish through the breaking waves.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-17.webp",
+            "group": "Beach & estuary",
+            "caption": "Miles of empty beach.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-15.webp",
+            "group": "Beach & estuary",
+            "caption": "Night falls over the Atlantic.",
+            "featured": false
+          }
+        },
+        "photo-14": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-08.webp",
+            "group": "Beach & estuary",
+            "caption": "The river and forest from above.",
+            "featured": false
+          }
+        },
+        "photo-15": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-05.webp",
+            "group": "Lodge",
+            "caption": "The lodge among the trees.",
+            "featured": false
+          }
+        },
+        "photo-16": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-06.webp",
+            "group": "Lodge",
+            "caption": "A bungalow veranda.",
+            "featured": false
+          }
+        },
+        "photo-17": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-gabon-07.webp",
+            "group": "Lodge",
+            "caption": "An air-conditioned bungalow room.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13",
+        "photo-14",
+        "photo-15",
+        "photo-16",
+        "photo-17"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Built for the surf.",
+        "intro": "Long casts, the right line and the right lure selection are vital. On request we can supply custom lures designed for Gabon.",
+        "callout_text": "Want help choosing your tackle? Our guides can check your setup and recommend expedition-ready gear.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Beach & surf",
+            "heading": "Heavy spinning",
+            "specs": "Main rod | 70–140 g · about 3 m\nReel | 6000–8000 size · PE 3–4\nLeader | 60–80 lb\nBig tarpon | 14000 reel · 80 lb braid · 250 lb leader"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "River lagoon",
+            "heading": "Light jigging",
+            "specs": "Rod | PE 1.5–2\nJigs | 30–80 g\nAlso | Paddle tails on jig heads\nMangroves | 4000–5000 reel · 20 lb braid"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "What to pack",
+            "heading": "Lures",
+            "specs": "Surf | Heavy 90–110 g stickbaits, sinking minnows\nTarpon | Plugs 70–90 g\nLagoon | Poppers 100–120 mm, walk-the-dog\nHooks | BKK Viper 41 or Raptor Z, 1/0–4/0"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "Your personal quotation confirms the final itinerary, price, accommodation and all inclusions before booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "Double bungalow at the lodge, full board\nOne night in Libreville, bed and breakfast\nTransfers and return Afrijet flight to Port Gentil\nRoad transfers between Port Gentil and Loango\nPark entry and fishing fees",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "International flights\nVisa\nAlcoholic drinks\nMeals and drinks in Libreville\nTips",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Gabon?",
+            "answer": "<p>Fly to Libreville, usually with Turkish Airlines or Air France from major European cities. After a night in Libreville, a short domestic flight to Port Gentil and a road transfer take you to the lodge.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "What about the visa?",
+            "answer": "<p>Apply online: it is quick and simple. We provide the invitation letter, and the visa is paid on arrival. Ask our team for current fees and entry rules.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need vaccinations?",
+            "answer": "<p>Yellow fever vaccination is mandatory. Malaria prophylaxis is not required by law, but we strongly recommend it. Check with your doctor before travelling.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "Is this trip right for my fishing experience?",
+            "answer": "<p>Surf fishing needs some fitness and confidence casting long rods into the waves, often at night. Tell us your experience and goals so we can help you prepare.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        },
+        "question-6": {
+          "type": "question",
+          "settings": {
+            "question": "How are dates and prices confirmed?",
+            "answer": "<p>Send a booking enquiry with your preferred window. Our team personally confirms departures, space, pricing and terms before anything is booked.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5",
+        "question-6"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Plan your next trip.",
-        "text": "Tell us your preferred window. Our team will confirm current departures and arrangements.",
-        "link_label": "Enquire about Gabon",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Gabon%20expedition"
+        "kicker": "Your next fishing story",
+        "heading": "Make Gabon\nyour next cast.",
+        "text": "Tell us what you want to fish for. We’ll help shape the trip.",
+        "primary_label": "Book your fishing trip",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "news": {
+      "type": "home-news",
+      "settings": {
+        "kicker": "Reports from the beach",
+        "heading": "Latest news.",
+        "link": "shopify://blogs/news",
+        "link_label": "All news",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "story-1": {
+          "type": "story",
+          "settings": {
+            "article": "news/gabon-season-opener-week-3-fishing-report-1"
+          }
+        },
+        "story-2": {
+          "type": "story",
+          "settings": {
+            "article": "news/gabon-season-opener-week-1-fishing-report"
+          }
+        }
+      },
+      "block_order": [
+        "story-1",
+        "story-2"
+      ]
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Gabon · Tarpon in the surf",
+        "summary": "6 or 8 days · Beach & estuary · Guided trip",
+        "brochure_label": "Brochure",
+        "book_label": "Book now"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "lodge",
+    "travel",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "news",
+    "booking"
   ]
 }

@@ -8,6 +8,8 @@ ignore:
 # AGENTS.md requires LiquidDoc headers on edited sections.
 UnsupportedDocTag:
   ignore:
+    - sections/article.liquid
+    - sections/blog.liquid
     - sections/header.liquid
     - sections/footer.liquid
     - sections/custom-section.liquid

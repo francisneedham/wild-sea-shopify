@@ -1,35 +1,145 @@
-{% comment %}
-  This section is used in the blog template to render the blog page listing all
-  articles within a blog.
+{% doc %}
+  Native news listing matching the legacy journal: editorial intro, destination tags,
+  two-column photo cards and numbered pagination. Settings control copy, filter tags,
+  page size and color scheme. No JavaScript required.
+  @example
+  {% section 'blog' %}
+{% enddoc %}
 
-  https://shopify.dev/docs/storefronts/themes/architecture/templates/blog
-{% endcomment %}
+{% render 'home-styles' %}
+{% assign filter_tags = section.settings.filter_tags | split: ',' %}
 
-<h1>{{ blog.title }}</h1>
+<section class="wildsea-journal color-scheme color-{{ section.settings.color_scheme }}" aria-labelledby="JournalTitle-{{ section.id }}">
+  <div class="home-wrap">
+    <header class="wildsea-journal__intro">
+      {% if section.settings.kicker != blank %}<p class="wildsea-journal__kicker">{{ section.settings.kicker | escape }}</p>{% endif %}
+      <h1 id="JournalTitle-{{ section.id }}">{{ section.settings.heading | default: blog.title | escape }}</h1>
+      {% if section.settings.intro != blank %}<p class="wildsea-journal__description">{{ section.settings.intro | escape }}</p>{% endif %}
+    </header>
 
-{% paginate blog.articles by 5 %}
-  {% for article in blog.articles %}
-    <div>
-      {% if article.image %}
-        {{ article.image | image_url: width: 1000 | image_tag }}
+    <nav class="wildsea-journal__filters" aria-label="Filter stories">
+      <a href="{{ blog.url }}" {% if current_tags == blank %}aria-current="page"{% endif %}>All stories</a>
+      {% for filter_tag in filter_tags %}
+        {% assign filter_label = filter_tag | strip %}
+        {% assign filter_handle = filter_label | handleize %}
+        {% assign tag_exists = false %}
+        {% assign tag_active = false %}
+        {% for tag in blog.all_tags %}
+          {% assign tag_handle = tag | handleize %}
+          {% if tag_handle == filter_handle %}{% assign tag_exists = true %}{% break %}{% endif %}
+        {% endfor %}
+        {% for tag in current_tags %}
+          {% assign tag_handle = tag | handleize %}
+          {% if tag_handle == filter_handle %}{% assign tag_active = true %}{% endif %}
+        {% endfor %}
+        {% if tag_exists %}<a href="{{ blog.url }}/tagged/{{ filter_handle }}" {% if tag_active %}aria-current="page"{% endif %}>{{ filter_label | capitalize | escape }}</a>{% endif %}
+      {% endfor %}
+    </nav>
+
+    {% paginate blog.articles by section.settings.articles_per_page %}
+      <div class="wildsea-journal__grid">
+        {% for article in blog.articles %}
+          {% liquid
+            assign image_loading = 'lazy'
+            if forloop.first
+              assign image_loading = 'eager'
+            endif
+            assign article_tag = article.tags.first
+            for filter_tag in filter_tags
+              assign filter_handle = filter_tag | strip | handleize
+              for tag in article.tags
+                assign tag_handle = tag | handleize
+                if tag_handle == filter_handle
+                  assign article_tag = filter_tag | strip
+                  break
+                endif
+              endfor
+            endfor
+          %}
+          <article class="wildsea-journal__card">
+            <a class="wildsea-journal__image" href="{{ article.url }}" tabindex="-1" aria-hidden="true">
+              {% if article.image %}
+                {{ article.image | image_url: width: 1500 | image_tag: widths: '375,550,750,1100,1500', sizes: '(max-width: 760px) calc(100vw - 44px), (max-width: 1100px) calc((100vw - 100px) / 2), (min-width: 1440px) 641px, calc((100vw - 158px) / 2)', loading: image_loading }}
+              {% endif %}
+            </a>
+            <div class="wildsea-journal__meta">
+              <time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d %B %Y' }}</time>
+              {% if article_tag != blank %}<span>{{ article_tag | capitalize | escape }}</span>{% endif %}
+            </div>
+            <h2><a href="{{ article.url }}">{{ article.title | escape }}</a></h2>
+            {% if article.excerpt_or_content != blank %}<p class="wildsea-journal__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 220 | escape }}</p>{% endif %}
+            <a class="wildsea-journal__read" href="{{ article.url }}" aria-label="Read the story: {{ article.title | escape }}">Read the story {% render 'lucide-icon', name: 'arrow-right' %}</a>
+          </article>
+        {% else %}
+          <p class="wildsea-journal__empty">No stories here yet. <a href="{{ blog.url }}">Browse all stories</a>.</p>
+        {% endfor %}
+      </div>
+      {% if paginate.pages > 1 %}
+        <nav class="wildsea-journal__pagination" aria-label="News pages">
+          {% if paginate.previous %}<a href="{{ paginate.previous.url }}" aria-label="Previous page">{% render 'lucide-icon', name: 'arrow-left' %}</a>{% endif %}
+          {% for part in paginate.parts %}
+            {% if part.is_link %}
+              <a href="{{ part.url }}" aria-label="Page {{ part.title }}">{{ part.title }}</a>
+            {% elsif part.title == paginate.current_page %}
+              <span aria-current="page" aria-label="Page {{ part.title }}">{{ part.title }}</span>
+            {% else %}<span>{{ part.title }}</span>{% endif %}
+          {% endfor %}
+          {% if paginate.next %}<a href="{{ paginate.next.url }}" aria-label="Next page">{% render 'lucide-icon', name: 'arrow-right' %}</a>{% endif %}
+        </nav>
       {% endif %}
-      <h2>
-        {{ article.title | link_to: article.url }}
-      </h2>
-      {% assign date = article.published_at | time_tag: format: 'date' %}
-      <p>{{ 'blog.article_metadata_html' | t: date: date, author: article.author }}</p>
-      <p>{{ article.excerpt }}</p>
-    </div>
-  {% endfor %}
+    {% endpaginate %}
+  </div>
+</section>
 
-  {%- if paginate.pages > 1 -%}
-    {{- paginate | default_pagination -}}
-  {%- endif -%}
-{% endpaginate %}
+{% stylesheet %}
+  .wildsea-journal { padding-bottom: 100px; }
+  .wildsea-journal__intro { padding-block: 75px 38px; }
+  .wildsea-journal__kicker { display: flex; align-items: center; gap: 12px; margin: 0 0 22px; font-size: var(--text-label); font-weight: 600; letter-spacing: .23em; text-transform: uppercase; }
+  .wildsea-journal__kicker::before { content: ''; width: 28px; height: 1px; background: currentColor; }
+  .wildsea-journal__intro h1 { margin: 0 0 25px; font-size: clamp(4.125rem, 8vw, 7rem); line-height: .95; letter-spacing: -.02em; text-transform: uppercase; overflow-wrap: anywhere; }
+  .wildsea-journal__description { max-width: 540px; margin: 0; font-size: var(--text-base); line-height: 1.8; color: color-mix(in srgb, var(--theme-text) 65%, var(--theme-background)); }
+  .wildsea-journal__filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-block: 20px; margin-bottom: 35px; border-block: 1px solid var(--theme-border); }
+  .wildsea-journal__filters a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border: 1px solid var(--theme-border); font-size: var(--text-label); text-decoration: none; }
+  .wildsea-journal__filters [aria-current] { background: var(--theme-text); color: var(--theme-background); border-color: var(--theme-text); }
+  .wildsea-journal__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px 30px; }
+  .wildsea-journal__card { min-width: 0; }
+  .wildsea-journal__image { display: block; height: 340px; overflow: hidden; background: var(--theme-border); }
+  .wildsea-journal__image img { width: 100%; height: 100%; object-fit: cover; }
+  .wildsea-journal__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 15px; margin-top: 22px; font-size: var(--text-label); letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--theme-text) 65%, var(--theme-background)); }
+  .wildsea-journal__meta span { max-width: 100%; padding: 6px 9px; color: var(--theme-text); background: color-mix(in srgb, var(--theme-text) 7%, var(--theme-background)); overflow-wrap: anywhere; }
+  .wildsea-journal__card h2 { max-width: 480px; margin: 16px 0; font-size: 2.5rem; line-height: 1.05; text-transform: uppercase; overflow-wrap: anywhere; }
+  .wildsea-journal__card h2 a { color: inherit; text-decoration: none; }
+  .wildsea-journal__excerpt { max-width: 450px; margin: 0 0 15px; font-size: var(--text-sm); line-height: 1.8; color: color-mix(in srgb, var(--theme-text) 65%, var(--theme-background)); }
+  .wildsea-journal__read { display: inline-flex; align-items: center; gap: 26px; min-height: 44px; padding-block: 12px; border-bottom: 1px solid currentColor; font-size: var(--text-label); font-weight: 700; letter-spacing: .13em; text-transform: uppercase; text-decoration: none; }
+  .wildsea-journal__read svg, .wildsea-journal__pagination svg { width: 18px; height: 18px; }
+  .wildsea-journal__pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 64px; }
+  .wildsea-journal__pagination a, .wildsea-journal__pagination span { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 8px; font-size: var(--text-base); text-decoration: none; }
+  .wildsea-journal__pagination [aria-current] { border-bottom: 2px solid currentColor; }
+  .wildsea-journal__empty { grid-column: 1 / -1; font-size: var(--text-base); }
+  .wildsea-journal a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+  @media (hover: hover) and (pointer: fine) {
+    .wildsea-journal__filters a:hover { background: var(--theme-text); color: var(--theme-background); }
+    .wildsea-journal__card h2 a:hover, .wildsea-journal__pagination a:hover { text-decoration: underline; text-underline-offset: .15em; }
+  }
+  @media (max-width: 760px) {
+    .wildsea-journal { padding-bottom: 64px; }
+    .wildsea-journal__intro { padding-top: 48px; }
+    .wildsea-journal__grid { grid-template-columns: 1fr; gap: 48px; }
+    .wildsea-journal__image { height: auto; aspect-ratio: 1.5; }
+    .wildsea-journal__card h2 { font-size: 2rem; }
+  }
+{% endstylesheet %}
 
 {% schema %}
 {
   "name": "t:general.blog",
-  "settings": []
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "The Wildsea journal" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Stories from the wild." },
+    { "type": "textarea", "id": "intro", "label": "Introduction", "default": "Life on the water. Discoveries beyond the map. Field notes from our guides and the places that inspire us." },
+    { "type": "text", "id": "filter_tags", "label": "Filter tags", "default": "djibouti,socotra,gabon,Los Roques", "info": "Comma-separated existing article tags, in display order." },
+    { "type": "range", "id": "articles_per_page", "label": "Articles per page", "min": 4, "max": 24, "step": 2, "default": 12 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ]
 }
 {% endschema %}

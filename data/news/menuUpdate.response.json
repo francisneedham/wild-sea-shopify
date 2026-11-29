@@ -1,0 +1,52 @@
+{
+  "data": {
+    "menuUpdate": {
+      "menu": {
+        "id": "gid://shopify/Menu/231671922801",
+        "handle": "main-menu",
+        "items": [
+          {
+            "id": "gid://shopify/MenuItem/647181074545",
+            "title": "Destinations",
+            "type": "PAGE",
+            "url": "/pages/destinations",
+            "resourceId": "gid://shopify/Page/162994716785"
+          },
+          {
+            "id": "gid://shopify/MenuItem/553595142257",
+            "title": "Shop",
+            "type": "CATALOG",
+            "url": "/collections/all",
+            "resourceId": null
+          },
+          {
+            "id": "gid://shopify/MenuItem/553595175025",
+            "title": "News",
+            "type": "BLOG",
+            "url": "/blogs/news",
+            "resourceId": "gid://shopify/Blog/93220733041"
+          },
+          {
+            "id": "gid://shopify/MenuItem/647181566065",
+            "title": "About",
+            "type": "PAGE",
+            "url": "/pages/contact",
+            "resourceId": "gid://shopify/Page/112960503921"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -68,41 +68,15 @@
       "settings": {
         "anchor": "our-story",
         "background": "none",
-        "kicker": "The people behind the adventure",
-        "heading": "Follow your passion.\nFind your people.",
-        "text": "<p>Wildsea began in 2012 with a passion for saltwater fishing and remote travel. Our team was among the first to fish parts of the Red Sea, the Gulf of Aden and the Indian Ocean, exploring coastlines beyond the usual routes.</p><p>Our guides bring together experience, curiosity and respect for the natural world. We look for unspoilt destinations and pair extraordinary fishing with the landscapes, nature and culture around it.</p>",
+        "kicker": "",
+        "heading": "Why us",
+        "text": "<p>Wild Sea Expedition was born from our endless passion for fishing and traveling over wild and unknown destinations, specializing since 2012 in Saltwater Fishing. We are a crew of explorers who have been the first to fish through a number of areas over the Red Sea (Sudan, Eritrea, Saudi Arabia, and Djibouti), the Gulf of Aden, and the Indian Ocean (Yemen, Somaliland) to discover places outside of the touristic route. Today we have more than 12 years of experience in exploring new places in the Indian Ocean and the world.</p><p>Our goal has always been to offer unparalleled experience in destinations that are unusual and exotic, our trips are not only fishing trips but also life experiences in very wild and pristine areas.</p><p>These days we are proud to have created one of the best fishing guide teams on the market and a premium selection of unique destinations, each one with a strong and unique character, each of our destinations has something to be remembered and something special.</p><h3><strong>MISSION</strong></h3><p>We ground our employment on discovering uncontaminated destinations in order to offer passionate anglers the chance to fish some of the last earthly paradises.</p><p>As we hold that every journey is a great opportunity to deeply understand the planet we inhabit, Wild Sea Expedition is pleased to offer our customers not only the fishing itself, but also naturalistic and cultural experiences.</p>",
         "original": "about-2",
         "image_alt": "Wildsea exploration in the Red Sea",
         "reverse": false
       },
-      "blocks": {
-        "p1": {
-          "type": "point",
-          "settings": {
-            "icon": "compass",
-            "text": "Saltwater fishing expeditions since 2012"
-          }
-        },
-        "p2": {
-          "type": "point",
-          "settings": {
-            "icon": "waves-horizontal",
-            "text": "Red Sea, Gulf of Aden and Indian Ocean pioneers"
-          }
-        },
-        "p3": {
-          "type": "point",
-          "settings": {
-            "icon": "users-round",
-            "text": "Fishing, nature and local culture in one journey"
-          }
-        }
-      },
-      "block_order": [
-        "p1",
-        "p2",
-        "p3"
-      ]
+      "blocks": {},
+      "block_order": []
     },
     "quote": {
       "type": "page-quote",

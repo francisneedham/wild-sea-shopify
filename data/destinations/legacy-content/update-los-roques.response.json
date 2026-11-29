@@ -1,0 +1,71 @@
+{
+  "data": {
+    "metaobjectUpdate": {
+      "metaobject": {
+        "handle": "los-roques",
+        "fields": [
+          {
+            "key": "title",
+            "value": "Los Roques"
+          },
+          {
+            "key": "caption",
+            "value": "Wade clear Caribbean flats for bonefish, permit and tarpon across the islands and cays of the Los Roques Archipelago."
+          },
+          {
+            "key": "season",
+            "value": "Year-round"
+          },
+          {
+            "key": "fishing_days",
+            "value": "6 full fishing days"
+          },
+          {
+            "key": "on_the_water",
+            "value": "Wading & guided boat trips"
+          },
+          {
+            "key": "target_species",
+            "value": "Bonefish, permit & tarpon"
+          },
+          {
+            "key": "listing_image",
+            "value": "gid://shopify/MediaImage/46288939450481"
+          },
+          {
+            "key": "region",
+            "value": "Venezuela · Caribbean Sea"
+          },
+          {
+            "key": "technique",
+            "value": "Fly fishing"
+          },
+          {
+            "key": "status",
+            "value": "available"
+          },
+          {
+            "key": "booking_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Los%20Roques%20fishing%20trip%20enquiry"
+          },
+          {
+            "key": "brochure_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Los%20Roques%20brochure%20request"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

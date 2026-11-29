@@ -1,0 +1,32 @@
+{% doc %}
+  Destination card for the split (fly / lure) listing.
+  @param {object} destination - Destinations metaobject entry.
+  @example
+  {% render 'destination-split-card', destination: destination %}
+{% enddoc %}
+{% assign is_closed = false %}
+{% if destination.status.value == 'closed' %}{% assign is_closed = true %}{% endif %}
+<a class="dsplit-card{% if is_closed %} dsplit-card--closed{% endif %}" href="{{ destination.system.url }}">
+  <div class="dsplit-card__image" data-reveal="image">
+    {% if destination.listing_image.value != blank %}
+      {% render 'destination-photo', image: destination.listing_image.value, alt: destination.title.value, sizes: '(max-width: 650px) 100vw, 50vw' %}
+    {% elsif destination.system.handle == 'socotra-fishing' %}
+      {% render 'destination-photo', original: 'socotra-0', alt: destination.title.value, sizes: '(max-width: 650px) 100vw, 50vw' %}
+    {% endif %}
+    {% if is_closed %}
+      <span class="dsplit-badge">Temporarily closed</span>
+    {% elsif destination.status.value == 'last slots' %}
+      <span class="dsplit-badge">Last slots</span>
+    {% endif %}
+  </div>
+  <div class="dsplit-card__body">
+    <p class="dsplit-card__region">{{ destination.region.value | escape }}</p>
+    <h3>{{ destination.title.value | escape }}</h3>
+    <p class="dsplit-card__caption">{{ destination.caption.value | escape }}</p>
+    <dl class="dsplit-card__facts">
+      {% if destination.technique.value != blank %}<div><dt>Technique</dt><dd>{{ destination.technique.value | escape }}</dd></div>{% endif %}
+      {% if destination.season.value != blank %}<div><dt>Season</dt><dd>{{ destination.season.value | escape }}</dd></div>{% endif %}
+    </dl>
+    <span class="dsplit-card__cta">{% if is_closed %}Register interest{% else %}Discover the expedition{% endif %} <span aria-hidden="true">→</span></span>
+  </div>
+</a>

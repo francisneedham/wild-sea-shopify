@@ -1,0 +1,817 @@
+{
+  "data": {
+    "nodes": [
+      {
+        "id": "gid://shopify/MediaImage/46521662374001",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-29dcf07eb1df07e8833a.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662406769",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-c5c975abcd3bb4b08400.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662439537",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4213611054e243b4795d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662472305",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-332d4d799cf07804b855.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662505073",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-5ce0b268b6169d1a1381.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662537841",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-3dae906925642da783a7.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662570609",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-fcf8f969ef4e792d7346.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662603377",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-00d16d2e05f7b159f4fb.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662636145",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d19f835a1cf05651afc2.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662668913",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-0f9e3931d0ec4e2b5256.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662701681",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-db89454a77feade8ccaa.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662734449",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d5e8339e8d41c83f21c8.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662767217",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-08b7a389bee60502293e.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662799985",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-33d3c6143e1331c4b160.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662832753",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-251ecaa4aea19b364372.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662865521",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-a316a6a78220cd84a6f2.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662898289",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-8549e5f925a56272254c.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662931057",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d99d43c353017a312ea2.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662963825",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-edc14a66768bbb3b1f59.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521662996593",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4034dc5d2e7f5e4ea555.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663029361",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-bd3dea75c41aa3edfe72.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663062129",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-5b3cfa75c3d459bdb880.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663094897",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-3719acbfb2c920731157.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663127665",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-ad164a0b744d2363f5f4.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663160433",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-b8acb6b0a20a1e9029ef.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663193201",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-fe8d9bfa41d92bafd42c.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663225969",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-292bb92886eb1f880d56.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663258737",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-2a68a4eb46c1e778c5dc.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663291505",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-f7cf826e75541e9a92c7.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663324273",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-272e1544677a770d50ec.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663357041",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-32fa145609a71d1fc16e.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663389809",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-043697bd64dfdd341446.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663422577",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-835ec166fc92c83cc291.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663455345",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-33dda65e76d4fc3f9511.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663488113",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-2ea31b930be8a698372c.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663520881",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4a8e0faf4850799f828c.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663553649",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-766f134be553ddc6586f.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663586417",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-35c960d142b3637c18fd.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663619185",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-e09c793e75f851e7ba9e.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663651953",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-f8e5884eeb4c7947954c.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663684721",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-6f96465e98ec749f3131.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663717489",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-a811cf8b50ea515a4752.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663750257",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-055d08bb49480a34de91.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663783025",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-cf8681b46bf347e6b355.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663815793",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-b4ac404ef2fe2b6b787d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663848561",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-c1a621219dcd65f67e0d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663881329",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-2ffe6fc7bcc593268a96.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663914097",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-1faa326ef3db698586fb.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663946865",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-ff2b1c102cb82d85623d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521663979633",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-5ecb70be91eab3e65f44.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664012401",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-b2eae3af1a7dfe8a292a.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664045169",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-59ad9e2ab16b4b8683d9.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664077937",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4df8cfa0b27c2964550f.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664110705",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-c80f5b4ffa89cee593dc.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664143473",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-139e26dff22a777e8e0f.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664176241",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-b85a7d3e74cdea068e0e.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664209009",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-ec91042fd1d270f6c48c.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664241777",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-0017b8e9f2c40feaf4aa.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664274545",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-5f15a97f1f2c0b1cf37c.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664307313",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-adc1740d291a61c5991b.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664340081",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-6dd22c2348605080a08b.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664372849",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-985914118b69386b645b.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664405617",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-3d92a6d82616dfd33dbf.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664438385",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-347b6e00c2ea8dc4546d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664471153",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-131f40d57faaec67fc05.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664503921",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-cae6f33aba8d7e098d20.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664536689",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-cb2224e72e6ddaed0083.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664569457",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d971771e3183a443b05f.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664602225",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-28530f0e132b1710de81.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664634993",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-a0a1cde4a91171154fb8.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664667761",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-972a370436cc15689b31.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664700529",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-343a325252fb80a433e0.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664733297",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-9ea56da1480d9831587c.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664766065",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-11c1eca2bcb208bca826.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664798833",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-5ef668c25eb1c3bc3815.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664831601",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-a9eb8ddf3208fd8fa518.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664864369",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-05021573fecb5f3bcada.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664897137",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-2d6b73c3689e538f9ba9.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664929905",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-465a1d025ac7aff2c13e.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664962673",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-21562f615857a7a05972.webp?v=1794157229"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521664995441",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-3097fcbd05aaebfb7a8c.webp?v=1794157229"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665028209",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-6fa98387475d51c54e71.webp?v=1794157229"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665060977",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-3dfc965cca647f4b6c9a.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665093745",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d13465ac55b03da4e6df.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665126513",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-21de9fd1156a52836839.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665159281",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-64afc8b05c06ef2b6fd6.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665192049",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-75ad036c5ea37b5bb5e8.webp?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665224817",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d755578eff024bef16da.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665257585",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-8b30cf6b0d67a3de86ec.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665290353",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-53ff31ec393657e33c16.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665323121",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-6b352e0a4605ba5afe9d.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665355889",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-ca3ee473af7a5be60c0b.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665388657",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-472ff06f3f5ef8a6346f.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665421425",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-ea09517714c7ab3273d0.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665454193",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-45bccd41fa3c04c0d4a5.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665486961",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4fbf4e62cf017c0a7e11.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665519729",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-f4029f77fd3126214642.jpg?v=1794157227"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665552497",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-4ac3165895dfdff133ef.jpg?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665585265",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-434ede6f33f0354d2d13.webp?v=1794157228"
+        }
+      },
+      {
+        "id": "gid://shopify/MediaImage/46521665618033",
+        "fileStatus": "READY",
+        "fileErrors": [],
+        "image": {
+          "url": "https://cdn.shopify.com/s/files/1/0706/7533/3233/files/legacy-news-d903f9b3f17bcfedadbc.webp?v=1794157229"
+        }
+      }
+    ]
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 3,
+      "actualQueryCost": 3,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1997,
+        "restoreRate": 100
+      }
+    }
+  }
+}

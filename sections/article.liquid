@@ -1,24 +1,61 @@
-{% comment %}
-  This section is used in the article template to render the article page, which
-  displays the full content of the blog post and can optionally include a
-  comments section for customers (not shown in this example).
+{% doc %}
+  Native journal article: centered headline, wide cover, readable prose and photo
+  sequences, original content/credits, adjacent stories and optional related cards.
+  Blog comment settings retain control over the native comment list and form.
+  @example
+  {% section 'article' %}
+{% enddoc %}
 
-  https://shopify.dev/docs/storefronts/themes/architecture/templates/article
-{% endcomment %}
+{% render 'home-styles' %}
 
-{% if article.image %}
-  {{ article.image | image_url: width: 1000 | image_tag }}
-{% endif %}
+<div class="wildsea-story color-scheme color-{{ section.settings.color_scheme }}">
+  <article class="home-wrap">
+    <header class="wildsea-story__header">
+      <a class="wildsea-story__back" href="{{ blog.url }}">{% render 'lucide-icon', name: 'arrow-left' %} Back to the journal</a>
+      <p class="wildsea-story__kicker">The Wildsea journal <span aria-hidden="true">/</span> <time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d %B %Y' }}</time></p>
+      <h1>{{ article.title | escape }}</h1>
+      <p class="wildsea-story__byline">By {{ article.author | escape }}</p>
+    </header>
 
-<h1>{{ article.title }}</h1>
+    {% if article.image %}
+      <div class="wildsea-story__cover">
+        {{ article.image | image_url: width: 2200 | image_tag: widths: '550,750,1100,1500,1800,2200', sizes: '(min-width: 1440px) 1312px, calc(100vw - 44px)', loading: 'eager', fetchpriority: 'high' }}
+      </div>
+    {% endif %}
 
-{% assign date = article.published_at | time_tag: format: 'date' %}
-<p>{{ 'blog.article_metadata_html' | t: date: date, author: article.author }}</p>
+    <div class="wildsea-story__content" data-js="article-content">{{ article.content }}</div>
 
-{{ article.content }}
+    <template data-js="article-carousel-template">
+      <section class="wildsea-story__strip" data-carousel data-carousel-owned aria-roledescription="carousel" aria-label="Story photos">
+        <div class="wildsea-story__strip-viewport" data-carousel-viewport>
+          <div class="wildsea-story__strip-track"></div>
+        </div>
+        <div class="wildsea-story__strip-controls">
+          <button type="button" data-carousel-prev aria-label="Previous photos">{% render 'lucide-icon', name: 'arrow-left' %}</button>
+          <button type="button" data-carousel-next aria-label="Next photos">{% render 'lucide-icon', name: 'arrow-right' %}</button>
+        </div>
+      </section>
+    </template>
+
+    <footer class="wildsea-story__footer">
+      {% if article.tags.size > 0 %}
+        <nav class="wildsea-story__tags" aria-label="Story topics">
+          {% for tag in article.tags %}<a href="{{ blog.url }}/tagged/{{ tag | handleize }}">{{ tag | escape }}</a>{% endfor %}
+        </nav>
+      {% endif %}
+      <a class="home-link" href="{{ blog.url }}">Back to the journal</a>
+    </footer>
+
+    {% if blog.previous_article or blog.next_article %}
+      <nav class="wildsea-story__adjacent" aria-label="More stories">
+        {% if blog.previous_article %}<a href="{{ blog.previous_article.url }}"><span>Previous story</span><h2>{{ blog.previous_article.title | escape }}</h2></a>{% endif %}
+        {% if blog.next_article %}<a href="{{ blog.next_article.url }}"><span>Next story</span><h2>{{ blog.next_article.title | escape }}</h2></a>{% endif %}
+      </nav>
+    {% endif %}
 
 {% if blog.comments_enabled? %}
-  <h2>{{ 'blog.article_comments' | t }}</h2>
+  <section class="wildsea-story__comments" aria-labelledby="StoryComments-{{ section.id }}">
+  <h2 id="StoryComments-{{ section.id }}">{{ 'blog.article_comments' | t }}</h2>
 
   <div id="comments">
     {% paginate article.comments by 10 %}
@@ -58,11 +95,104 @@
 
     <input type="submit" value="{{ 'blog.comment_form_submit' | t }}">
   {% endform %}
+  </section>
 {% endif %}
+  </article>
+
+  {% if section.settings.show_related %}
+    <section class="wildsea-story__related" aria-labelledby="RelatedStories-{{ section.id }}">
+      <div class="home-wrap">
+        <div class="home-top">
+          <div><p class="home-kicker">Keep exploring</p><h2 class="home-heading" id="RelatedStories-{{ section.id }}">More from the journal.</h2></div>
+          <a class="home-link" href="{{ blog.url }}">All news</a>
+        </div>
+        <div class="home-grid home-news-grid">
+          {% assign related_count = 0 %}
+          {% for related in blog.articles limit: 3 %}
+            {% unless related.id == article.id %}
+              {% assign related_date = related.published_at | date: '%d %B %Y' %}
+              {% assign related_text = related.excerpt_or_content | strip_html | truncate: 180 %}
+              {% render 'home-card', image: related.image, heading: related.title, text: related_text, kicker: related_date, link: related.url, link_label: 'Read the story', sizes: '(max-width: 649px) 100vw, 50vw' %}
+              {% assign related_count = related_count | plus: 1 %}
+              {% if related_count == 2 %}{% break %}{% endif %}
+            {% endunless %}
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endif %}
+</div>
+
+{% stylesheet %}
+  .wildsea-story__header { max-width: 1000px; margin-inline: auto; padding-block: 40px 55px; text-align: center; }
+  .wildsea-story__back { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: 30px; font-size: var(--text-label); text-decoration: none; }
+  .wildsea-story__back svg { width: 16px; height: 16px; }
+  .wildsea-story__kicker { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; font-size: var(--text-label); letter-spacing: .14em; text-transform: uppercase; }
+  .wildsea-story__header h1 { margin: 0 0 24px; font-size: clamp(3.4375rem, 6.5vw, 5.8125rem); line-height: 1.02; letter-spacing: -.02em; text-transform: uppercase; overflow-wrap: anywhere; }
+  .wildsea-story__byline { margin: 0; font-size: var(--text-sm); color: color-mix(in srgb, var(--theme-text) 65%, var(--theme-background)); }
+  .wildsea-story__cover { height: 590px; background: var(--theme-border); }
+  .wildsea-story__cover img { width: 100%; height: 100%; object-fit: cover; }
+  .wildsea-story__content { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 24px; padding-block: 65px; }
+  .wildsea-story__content > * { grid-column: 1 / -1; width: min(100%, 720px); min-width: 0; margin: 0 auto; overflow-wrap: anywhere; }
+  .wildsea-story__content p, .wildsea-story__content li { font-size: var(--text-base); line-height: 1.85; color: color-mix(in srgb, var(--theme-text) 75%, var(--theme-background)); }
+  .wildsea-story__content > p:nth-child(1 of p:not(:has(img))) { font-size: 1.3125rem; line-height: 1.7; color: var(--theme-text); }
+  .wildsea-story__content h2 { margin-top: 25px; font-size: clamp(2rem, 4vw, 2.8125rem); line-height: 1.1; text-transform: uppercase; }
+  .wildsea-story__content h3 { margin-top: 15px; font-size: 1.75rem; line-height: 1.15; }
+  .wildsea-story__content img { display: block; width: 100%; height: auto; }
+  .wildsea-story__content > p:has(> img:only-child) { width: 100%; margin-block: 12px; }
+  .wildsea-story__content > p:has(> img:only-child):has(+ p > img:only-child), .wildsea-story__content > p:has(> img:only-child) + p:has(> img:only-child) { grid-column: auto; align-self: stretch; }
+  .wildsea-story__content > p:has(> img:only-child):has(+ p > img:only-child) img, .wildsea-story__content > p:has(> img:only-child) + p:has(> img:only-child) img { height: 100%; object-fit: contain; }
+  .wildsea-story__content a { text-decoration: underline; text-underline-offset: .2em; }
+  .wildsea-story__content ul, .wildsea-story__content ol { padding-left: 24px; }
+  .wildsea-story__content blockquote { border-left: 2px solid var(--theme-border); padding-left: 24px; font-size: var(--text-lg); }
+  .wildsea-story__content iframe, .wildsea-story__content video { max-width: 100%; }
+  .wildsea-story__content table { display: block; overflow-x: auto; }
+  .wildsea-story__content > .wildsea-story__strip { width: 100vw; max-width: none; margin-block: 12px; margin-inline: calc(50% - 50vw); }
+  .wildsea-story__strip-viewport { overflow: hidden; touch-action: pan-y pinch-zoom; cursor: grab; }
+  .wildsea-story__strip-viewport:active { cursor: grabbing; }
+  .wildsea-story__strip-track { display: flex; margin-left: -16px; }
+  .wildsea-story__strip-track > p { box-sizing: border-box; flex: 0 0 auto; max-width: 90vw; height: 420px; margin: 0; padding-left: 16px; }
+  .wildsea-story__strip-track > p img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+  .wildsea-story__strip-controls { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; padding-inline: 22px; }
+  .wildsea-story__strip-controls button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--theme-border); cursor: pointer; }
+  .wildsea-story__strip-controls svg { width: 18px; height: 18px; }
+  .wildsea-story__strip[data-carousel-static] .wildsea-story__strip-controls { display: none; }
+  .wildsea-story__strip[data-carousel-static] .wildsea-story__strip-track { justify-content: center; margin-left: 0; }
+  .wildsea-story__strip[data-carousel-static] .wildsea-story__strip-track > p:first-child { padding-left: 0; }
+  .wildsea-story__footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding-block: 30px; border-block: 1px solid var(--theme-border); }
+  .wildsea-story__tags { display: flex; flex-wrap: wrap; gap: 10px; max-width: 800px; }
+  .wildsea-story__tags a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border: 1px solid var(--theme-border); font-size: var(--text-label); overflow-wrap: anywhere; }
+  .wildsea-story__adjacent { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; padding-block: 48px 64px; }
+  .wildsea-story__adjacent a { color: inherit; text-decoration: none; }
+  .wildsea-story__adjacent span { font-size: var(--text-label); letter-spacing: .1em; text-transform: uppercase; }
+  .wildsea-story__adjacent h2 { margin-top: 16px; font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.1; text-transform: uppercase; overflow-wrap: anywhere; }
+  .wildsea-story__related { padding-block: 80px; background: color-mix(in srgb, var(--theme-text) 3%, var(--theme-background)); }
+  .wildsea-story__comments { max-width: 720px; margin: 0 auto 64px; }
+  .wildsea-story__comments h2 { margin-block: 24px; font-size: 2rem; }
+  .wildsea-story__comments form > div { display: grid; gap: 8px; margin-bottom: 20px; }
+  .wildsea-story__comments label { font-size: var(--text-sm); }
+  .wildsea-story__comments input, .wildsea-story__comments textarea { padding: 12px; border: 1px solid var(--theme-border); font-size: var(--text-base); }
+  .wildsea-story a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+  @media (hover: hover) and (pointer: fine) { .wildsea-story__adjacent a:hover h2, .wildsea-story__back:hover { text-decoration: underline; text-underline-offset: .15em; } }
+  @media (max-width: 760px) {
+    .wildsea-story__header { padding-block: 24px 36px; }
+    .wildsea-story__cover { height: auto; aspect-ratio: 4 / 3; }
+    .wildsea-story__content { display: block; padding-block: 36px; }
+    .wildsea-story__content > * { margin-block: 0 24px; }
+    .wildsea-story__content > p:has(> img:only-child) { margin-block: 28px; }
+    .wildsea-story__content > .wildsea-story__strip { margin-block: 28px; }
+    .wildsea-story__strip-track > p { height: 280px; }
+    .wildsea-story__adjacent { grid-template-columns: 1fr; gap: 30px; }
+    .wildsea-story__related { padding-block: 56px; }
+  }
+{% endstylesheet %}
 
 {% schema %}
 {
   "name": "t:general.article",
-  "settings": []
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "checkbox", "id": "show_related", "label": "Show related stories", "default": true }
+  ]
 }
 {% endschema %}

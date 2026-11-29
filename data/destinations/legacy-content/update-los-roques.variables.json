@@ -1,0 +1,15 @@
+{
+ "id": "gid://shopify/Metaobject/650324607089",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Los%20Roques%20fishing%20trip%20enquiry"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Los%20Roques%20brochure%20request"
+   }
+  ]
+ }
+}

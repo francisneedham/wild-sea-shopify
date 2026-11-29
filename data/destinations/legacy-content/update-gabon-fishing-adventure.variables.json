@@ -1,0 +1,19 @@
+{
+ "id": "gid://shopify/Metaobject/650324443249",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "fishing_days",
+    "value": "6 or 8 days"
+   },
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Gabon%20fishing%20trip%20enquiry"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Gabon%20brochure%20request"
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+  "data": {
+    "metaobjectUpdate": {
+      "metaobject": {
+        "handle": "socotra-fly-fishing",
+        "fields": [
+          {
+            "key": "title",
+            "value": "Socotra Fly Fishing"
+          },
+          {
+            "key": "caption",
+            "value": "Explore Socotra’s Indian Ocean shores with a fly rod, from trevally and bonefish to permit, triggerfish and reef species."
+          },
+          {
+            "key": "season",
+            "value": "October / March–April"
+          },
+          {
+            "key": "fishing_days",
+            "value": "Two-week remote trips"
+          },
+          {
+            "key": "on_the_water",
+            "value": "Small guided groups"
+          },
+          {
+            "key": "target_species",
+            "value": "Trevally & reef species"
+          },
+          {
+            "key": "listing_image",
+            "value": "gid://shopify/MediaImage/46288939483249"
+          },
+          {
+            "key": "region",
+            "value": "Yemen · Indian Ocean"
+          },
+          {
+            "key": "technique",
+            "value": "Fly fishing"
+          },
+          {
+            "key": "status",
+            "value": "available"
+          },
+          {
+            "key": "booking_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20fly%20fishing%20trip%20enquiry"
+          },
+          {
+            "key": "brochure_url",
+            "value": "mailto:fishing@wildseaexpedition.com?subject=Socotra%20fly%20fishing%20brochure%20request"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

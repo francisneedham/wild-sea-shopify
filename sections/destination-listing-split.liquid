@@ -1,0 +1,282 @@
+{% comment %}
+  Alternative Destinations listing (?view=alternative): splits expeditions into
+  Conventional fishing (first) vs Fly fishing. A destination is "fly" when its technique contains "fly";
+  every other technique (popping, jigging, beach casting) goes to the lure chapter.
+  @example
+  Add this section to page.alternative.json.
+{% endcomment %}
+{% render 'destination-styles' %}
+
+{%- liquid
+  assign fly_count = 0
+  assign lure_count = 0
+  assign fly_fallback = blank
+  assign lure_fallback = blank
+  for destination in metaobjects.destinations.values
+    assign tech = destination.technique.value | downcase
+    if tech contains 'fly'
+      assign fly_count = fly_count | plus: 1
+      if fly_fallback == blank and destination.listing_image.value != blank and destination.status.value != 'closed'
+        assign fly_fallback = destination.listing_image.value
+      endif
+    else
+      assign lure_count = lure_count | plus: 1
+      if lure_fallback == blank and destination.listing_image.value != blank and destination.status.value != 'closed'
+        assign lure_fallback = destination.listing_image.value
+      endif
+    endif
+  endfor
+  assign fly_image = section.settings.fly_image | default: fly_fallback
+  assign lure_image = section.settings.lure_image | default: lure_fallback
+-%}
+
+<div class="dsplit">
+  <div class="destination-wrap dsplit-intro">
+    <p class="destination-eyebrow">{{ section.settings.kicker | escape }}</p>
+    <h1 data-reveal="title">{{ section.settings.heading | escape }}</h1>
+    <p class="destination-lead">{{ section.settings.intro | escape }}</p>
+  </div>
+
+  {%- comment -%} Two doors: one per discipline. {%- endcomment -%}
+  <nav class="dsplit-doors" aria-label="Choose a fishing style">
+    {% for side in (1..2) %}
+      {%- liquid
+        if side == 2
+          assign key = 'fly'
+          assign door_image = fly_image
+          assign label = section.settings.fly_label
+          assign title = section.settings.fly_heading
+          assign tagline = section.settings.fly_tagline
+          assign species = section.settings.fly_species
+          assign count = fly_count
+        else
+          assign key = 'lure'
+          assign door_image = lure_image
+          assign label = section.settings.lure_label
+          assign title = section.settings.lure_heading
+          assign tagline = section.settings.lure_tagline
+          assign species = section.settings.lure_species
+          assign count = lure_count
+        endif
+      -%}
+      <a class="dsplit-door dsplit-door--{{ key }}" href="#dsplit-{{ key }}">
+        <div class="dsplit-door__image">
+          {% if door_image != blank %}
+            {% render 'destination-photo', image: door_image, alt: '', sizes: '(max-width: 750px) 100vw, 60vw', priority: true %}
+          {% endif %}
+        </div>
+        <div class="dsplit-door__content">
+          <span class="dsplit-door__index">0{{ side }} · {{ label | escape }}</span>
+          <h2>{{ title | escape }}</h2>
+          <p class="dsplit-door__tagline">{{ tagline | escape }}</p>
+          {% if species != blank %}
+            <ul class="dsplit-species">
+              {% assign species_list = species | split: ',' %}
+              {% for s in species_list %}<li>{{ s | strip | escape }}</li>{% endfor %}
+            </ul>
+          {% endif %}
+          <span class="dsplit-door__cta">{{ count }} {% if count == 1 %}expedition{% else %}expeditions{% endif %} <span aria-hidden="true">↓</span></span>
+        </div>
+      </a>
+    {% endfor %}
+  </nav>
+
+  {%- comment -%} Sticky switch between the two chapters. {%- endcomment -%}
+  <div class="dsplit-switch">
+    <div class="dsplit-switch__inner">
+      <a href="#dsplit-lure" class="dsplit-switch__lure">{{ section.settings.lure_label | escape }} <span>{{ lure_count }}</span></a>
+      <a href="#dsplit-fly" class="dsplit-switch__fly">{{ section.settings.fly_label | escape }} <span>{{ fly_count }}</span></a>
+    </div>
+  </div>
+
+  {% for side in (1..2) %}
+    {%- liquid
+      if side == 2
+        assign key = 'fly'
+        assign label = section.settings.fly_label
+        assign title = section.settings.fly_heading
+        assign intro = section.settings.fly_intro
+        assign style = section.settings.fly_style
+        assign water = section.settings.fly_water
+        assign gear = section.settings.fly_gear
+        assign species = section.settings.fly_species
+      else
+        assign key = 'lure'
+        assign label = section.settings.lure_label
+        assign title = section.settings.lure_heading
+        assign intro = section.settings.lure_intro
+        assign style = section.settings.lure_style
+        assign water = section.settings.lure_water
+        assign gear = section.settings.lure_gear
+        assign species = section.settings.lure_species
+      endif
+    -%}
+    <section class="dsplit-chapter dsplit-chapter--{{ key }}" id="dsplit-{{ key }}" aria-labelledby="dsplit-{{ key }}-title">
+      <div class="destination-wrap">
+        <header class="dsplit-chapter__head">
+          <span class="dsplit-chapter__number" aria-hidden="true">0{{ side }}</span>
+          <div>
+            <p class="destination-eyebrow">{{ label | escape }}</p>
+            <h2 id="dsplit-{{ key }}-title" data-reveal="title">{{ title | escape }}</h2>
+            <p class="dsplit-chapter__intro">{{ intro | escape }}</p>
+          </div>
+          <dl class="dsplit-profile">
+            {% if style != blank %}<div><dt>Style</dt><dd>{{ style | escape }}</dd></div>{% endif %}
+            {% if water != blank %}<div><dt>Water</dt><dd>{{ water | escape }}</dd></div>{% endif %}
+            {% if gear != blank %}<div><dt>Gear</dt><dd>{{ gear | escape }}</dd></div>{% endif %}
+            {% if species != blank %}<div><dt>Species</dt><dd>{{ species | escape }}</dd></div>{% endif %}
+          </dl>
+        </header>
+
+        <div class="dsplit-grid">
+          {%- comment -%} Open expeditions first, closed ones after. {%- endcomment -%}
+          {% for pass in (1..2) %}
+            {% for destination in metaobjects.destinations.values %}
+              {%- liquid
+                assign tech = destination.technique.value | downcase
+                assign is_fly = false
+                if tech contains 'fly'
+                  assign is_fly = true
+                endif
+                assign closed = false
+                if destination.status.value == 'closed'
+                  assign closed = true
+                endif
+                assign dest_side = 1
+                if is_fly
+                  assign dest_side = 2
+                endif
+                assign dest_pass = 1
+                if closed
+                  assign dest_pass = 2
+                endif
+                assign show = false
+                if dest_side == side and dest_pass == pass
+                  assign show = true
+                endif
+              -%}
+              {% if show %}{% render 'destination-split-card', destination: destination %}{% endif %}
+            {% endfor %}
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endfor %}
+</div>
+
+{% stylesheet %}
+  .dsplit { --dsplit-ink: #102c2d; --dsplit-deep: #071e1d; --dsplit-gold: #dfc89e; --dsplit-sage: #eaede3; --dsplit-moss: #5f7559; }
+  .dsplit-intro { padding: clamp(64px, 9vw, 130px) 0 45px; }
+  .dsplit-intro h1 { margin: 0 0 20px; font-size: clamp(56px, 9vw, 130px); line-height: .9; }
+
+  /* Doors */
+  .dsplit-doors { display: flex; min-height: clamp(520px, 78vh, 820px); }
+  .dsplit-door { position: relative; flex: 1 1 0; display: flex; align-items: end; overflow: hidden; color: #fff; text-decoration: none; }
+  .dsplit-door--fly { background: var(--dsplit-moss); }
+  .dsplit-door--lure { background: var(--dsplit-ink); }
+  .dsplit-door__image { position: absolute; inset: 0; }
+  .dsplit-door__image img { width: 100%; height: 100%; object-fit: cover; }
+  .dsplit-door::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+  .dsplit-door--fly::after { background: linear-gradient(0deg, #2b3a28e6 0%, #2b3a2840 55%, transparent), linear-gradient(90deg, #eaede31f, transparent); }
+  .dsplit-door--lure::after { background: linear-gradient(0deg, #071e1df0 0%, #071e1d70 55%, #071e1d30); }
+  .dsplit-door + .dsplit-door { border-left: 1px solid #ffffff40; }
+  .dsplit-door__content { position: relative; z-index: 1; width: 100%; max-width: 620px; padding: clamp(28px, 4vw, 60px); }
+  .dsplit-door__index { display: block; margin-bottom: 18px; font-size: var(--text-label); font-weight: 600; letter-spacing: .23em; text-transform: uppercase; }
+  .dsplit-door--lure .dsplit-door__index { color: var(--dsplit-gold); }
+  .dsplit-door h2 { margin: 0 0 16px; font-size: clamp(48px, 6.4vw, 104px); line-height: .9; letter-spacing: -.02em; text-transform: uppercase; }
+  .dsplit-door__tagline { max-width: 42ch; margin: 0 0 22px; font-size: var(--text-sm); line-height: 1.7; color: #ffffffd9; }
+  .dsplit-species { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .dsplit-species li { padding: 6px 10px; border: 1px solid #ffffff66; font-size: var(--text-label); letter-spacing: .06em; text-transform: uppercase; }
+  .dsplit-door__cta { display: inline-flex; gap: 14px; padding-bottom: 8px; border-bottom: 1px solid currentColor; font-size: var(--text-label); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+
+  /* Sticky switch */
+  .dsplit-switch { position: sticky; top: calc(var(--header-height, 0px) - 1px); z-index: 20; background: #080d0d; }
+  .dsplit-switch__inner { display: grid; grid-template-columns: 1fr 1fr; }
+  .dsplit-switch a { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 18px var(--site-gutter); color: #d3d9d2; font-size: var(--text-label); font-weight: 600; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; transition: background .25s, color .25s; }
+  .dsplit-switch a span { display: inline-grid; place-items: center; min-width: 24px; height: 24px; border: 1px solid currentColor; border-radius: 999px; font-size: var(--text-label); letter-spacing: 0; }
+  .dsplit-switch__fly:hover { background: var(--dsplit-sage); color: var(--dsplit-ink); }
+  .dsplit-switch__lure:hover { background: var(--dsplit-gold); color: var(--dsplit-ink); }
+  .dsplit-switch a + a { border-left: 1px solid #ffffff25; }
+  html:has(.dsplit-switch) { scroll-padding-top: calc(var(--header-height, 0px) + 60px); }
+
+  /* Chapters */
+  .dsplit-chapter { padding-block: clamp(70px, 9vw, 130px); }
+  .dsplit-chapter--fly { background: var(--dsplit-sage); color: var(--dsplit-ink); }
+  .dsplit-chapter--lure { background: var(--dsplit-ink); color: #fff; }
+  .dsplit-chapter--lure .destination-eyebrow { color: var(--dsplit-gold); }
+  .dsplit-chapter__head { display: grid; grid-template-columns: auto minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 70px); align-items: start; margin-bottom: clamp(44px, 6vw, 80px); }
+  .dsplit-chapter__number { font-family: var(--font-heading-family); font-size: clamp(70px, 9vw, 150px); font-weight: 600; line-height: .8; }
+  .dsplit-chapter--fly .dsplit-chapter__number { color: #a4b29b; }
+  .dsplit-chapter--lure .dsplit-chapter__number { color: var(--dsplit-gold); }
+  .dsplit-chapter h2 { margin: 0 0 22px; font-size: clamp(44px, 5.4vw, 84px); line-height: .95; letter-spacing: -.02em; text-transform: uppercase; }
+  .dsplit-chapter__intro { max-width: 52ch; margin: 0; font-size: var(--text-sm); line-height: 1.8; color: color-mix(in srgb, currentColor 78%, transparent); }
+  .dsplit-profile { margin: 0; border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+  .dsplit-profile > div { display: grid; grid-template-columns: 90px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent); font-size: var(--text-sm); line-height: 1.6; }
+  .dsplit-profile dt { font-size: var(--text-label); letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, currentColor 60%, transparent); padding-top: 2px; }
+  .dsplit-profile dd { margin: 0; }
+
+  /* Cards */
+  .dsplit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(30px, 4vw, 56px) clamp(24px, 3vw, 40px); }
+  .dsplit-card { min-width: 0; display: block; color: inherit; text-decoration: none; }
+  .dsplit-card__image { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: color-mix(in srgb, currentColor 12%, transparent); }
+  .dsplit-card__image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+  .dsplit-card:hover .dsplit-card__image img { transform: scale(1.04); }
+  .dsplit-card--closed .dsplit-card__image img { filter: grayscale(.85); opacity: .75; }
+  .dsplit-badge { position: absolute; top: 16px; left: 16px; z-index: 1; padding: 7px 10px; background: var(--dsplit-gold); color: var(--dsplit-ink); font-size: var(--text-label); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .dsplit-card__body { padding-top: 24px; }
+  .dsplit-card__region { margin: 0 0 10px; font-size: var(--text-label); letter-spacing: .18em; text-transform: uppercase; color: color-mix(in srgb, currentColor 62%, transparent); }
+  .dsplit-card h3 { margin: 0 0 14px; font-size: clamp(32px, 3.6vw, 52px); line-height: 1; text-transform: uppercase; }
+  .dsplit-card__caption { max-width: 58ch; margin: 0; font-size: var(--text-sm); line-height: 1.7; color: color-mix(in srgb, currentColor 78%, transparent); }
+  .dsplit-card__facts { display: flex; flex-wrap: wrap; gap: 28px; margin: 20px 0 0; padding-top: 16px; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+  .dsplit-card__facts dt { margin-bottom: 4px; font-size: var(--text-label); letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, currentColor 58%, transparent); }
+  .dsplit-card__facts dd { margin: 0; font-size: var(--text-sm); font-weight: 500; }
+  .dsplit-card__cta { display: inline-flex; gap: 14px; margin-top: 22px; padding-bottom: 6px; border-bottom: 1px solid currentColor; font-size: var(--text-label); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  .dsplit-chapter--lure .dsplit-card__cta { color: var(--dsplit-gold); }
+
+  @media (max-width: 900px) {
+    .dsplit-chapter__head { grid-template-columns: auto minmax(0, 1fr); }
+    .dsplit-profile { grid-column: 1 / -1; }
+  }
+  @media (max-width: 750px) {
+    .dsplit-doors { flex-direction: column; min-height: 0; }
+    .dsplit-door { min-height: 70vh; }
+    .dsplit-door + .dsplit-door { border-left: 0; border-top: 1px solid #ffffff40; }
+    .dsplit-grid { grid-template-columns: 1fr; }
+    .dsplit-chapter__head { grid-template-columns: 1fr; }
+    .dsplit-chapter__number { font-size: 64px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dsplit-card__image img { transition: none; }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Destination listing split",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find your frontier" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Two ways to fish the wild." },
+    { "type": "textarea", "id": "intro", "label": "Introduction", "default": "Choose your water first. Conventional popping and jigging on bluewater reefs, or fly fishing on remote flats." },
+    { "type": "header", "content": "Fly fishing" },
+    { "type": "image_picker", "id": "fly_image", "label": "Door image", "info": "Defaults to the first open fly destination photo." },
+    { "type": "text", "id": "fly_label", "label": "Label", "default": "Fly fishing" },
+    { "type": "text", "id": "fly_heading", "label": "Heading", "default": "Fly fishing" },
+    { "type": "text", "id": "fly_tagline", "label": "Door tagline", "default": "Wade remote flats and sight-cast to fish that see almost no anglers." },
+    { "type": "textarea", "id": "fly_intro", "label": "Chapter intro", "default": "Quiet water, long walks and the single cast that matters. Our fly expeditions take you to empty flats and reef edges, where reading the water is half the game." },
+    { "type": "text", "id": "fly_style", "label": "Style", "default": "Wading, sight casting" },
+    { "type": "text", "id": "fly_water", "label": "Water", "default": "Flats, lagoons, reef edges" },
+    { "type": "text", "id": "fly_gear", "label": "Gear", "default": "8–12 wt fly rods" },
+    { "type": "text", "id": "fly_species", "label": "Species", "info": "Comma separated", "default": "Bonefish, Permit, Triggerfish, Trevally" },
+    { "type": "header", "content": "Conventional fishing" },
+    { "type": "image_picker", "id": "lure_image", "label": "Door image", "info": "Defaults to the first open non-fly destination photo." },
+    { "type": "text", "id": "lure_label", "label": "Label", "default": "Conventional fishing" },
+    { "type": "text", "id": "lure_heading", "label": "Heading", "default": "Conventional fishing" },
+    { "type": "text", "id": "lure_tagline", "label": "Door tagline", "default": "Fish strong currents and wild reefs with poppers, stickbaits and jigs." },
+    { "type": "textarea", "id": "lure_intro", "label": "Chapter intro", "default": "Heavy tackle, strong currents and explosive strikes. Our lure expeditions fish offshore reefs, drop-offs and wild beaches for the hardest-fighting fish in the sea." },
+    { "type": "text", "id": "lure_style", "label": "Style", "default": "Popping, jigging, shore casting" },
+    { "type": "text", "id": "lure_water", "label": "Water", "default": "Reefs, drop-offs, surf beaches" },
+    { "type": "text", "id": "lure_gear", "label": "Gear", "default": "PE 6–10 spinning, jigging rods" },
+    { "type": "text", "id": "lure_species", "label": "Species", "info": "Comma separated", "default": "Giant trevally, Dogtooth tuna, Amberjack, Tarpon" }
+  ]
+}
+{% endschema %}

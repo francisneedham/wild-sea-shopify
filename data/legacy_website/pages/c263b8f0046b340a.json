@@ -1,0 +1,601 @@
+{
+  "id": "c263b8f0046b340a",
+  "url": "https://www.wildseaexpedition.com/cart",
+  "title": "Wild Sea Expedition",
+  "description": "",
+  "language": "en-US",
+  "languageSource": "html-lang",
+  "languageSignals": [
+    {
+      "source": "html-lang",
+      "language": "en-US"
+    }
+  ],
+  "canonicalUrl": null,
+  "markdown": "",
+  "images": [],
+  "layoutImages": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5ff069cde136752810907ec8/4db80a8c-f212-4fbc-8795-c981f790e983/wse-favicon.png?format=1500w",
+      "alt": "Wild Sea Expedition",
+      "source": "src"
+    },
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/5ff069cde136752810907ec8/f2dedcbf-7345-4e5a-84df-f73b0867a07c/wse-footer.png?format=2500w",
+      "alt": "",
+      "source": "srcset"
+    }
+  ],
+  "metadataImages": [
+    {
+      "url": "http://images.squarespace-cdn.com/content/v1/5ff069cde136752810907ec8/4db80a8c-f212-4fbc-8795-c981f790e983/wse-favicon.png?format=1500w",
+      "alt": "",
+      "source": "og:image"
+    }
+  ],
+  "embeds": [],
+  "links": [
+    {
+      "url": "https://www.wildseaexpedition.com/cart",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "0",
+      "context": "content",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#page",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Skip to Content",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/",
+      "targetUrl": "https://www.wildseaexpedition.com/",
+      "text": "",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "targetUrl": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "targetUrl": "https://www.facebook.com/wildseaexpedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "targetUrl": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/",
+      "targetUrl": "https://www.wildseaexpedition.com/",
+      "text": "",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "targetUrl": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "targetUrl": "https://www.facebook.com/wildseaexpedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "targetUrl": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "targetUrl": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "targetUrl": "https://www.facebook.com/wildseaexpedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "targetUrl": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "navigation",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/impressum",
+      "targetUrl": "https://www.wildseaexpedition.com/impressum",
+      "text": "Impressum",
+      "context": "footer",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "targetUrl": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "footer",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "targetUrl": "https://www.facebook.com/wildseaexpedition",
+      "text": "",
+      "context": "footer",
+      "internal": false,
+      "resource": false
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "targetUrl": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "footer",
+      "internal": false,
+      "resource": false
+    }
+  ],
+  "externalLinks": [
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "navigation",
+      "kind": "social",
+      "provider": "YouTube"
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "text": "",
+      "context": "navigation",
+      "kind": "social",
+      "provider": "Facebook"
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "navigation",
+      "kind": "social",
+      "provider": "Instagram"
+    },
+    {
+      "url": "http://www.youtube.com/@wildseaexpedition4324",
+      "text": "",
+      "context": "footer",
+      "kind": "social",
+      "provider": "YouTube"
+    },
+    {
+      "url": "https://www.facebook.com/wildseaexpedition/",
+      "text": "",
+      "context": "footer",
+      "kind": "social",
+      "provider": "Facebook"
+    },
+    {
+      "url": "http://instagram.com/wild_sea_expedition",
+      "text": "",
+      "context": "footer",
+      "kind": "social",
+      "provider": "Instagram"
+    }
+  ],
+  "linkedResources": [
+    {
+      "url": "https://www.wildseaexpedition.com/cart",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "0",
+      "context": "content",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#page",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Skip to Content",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/",
+      "targetUrl": "https://www.wildseaexpedition.com/",
+      "text": "",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/",
+      "targetUrl": "https://www.wildseaexpedition.com/",
+      "text": "",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/about",
+      "targetUrl": "https://www.wildseaexpedition.com/en/about",
+      "text": "About us",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/expeditions",
+      "targetUrl": "https://www.wildseaexpedition.com/en/expeditions",
+      "text": "Expeditions",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/gallery",
+      "targetUrl": "https://www.wildseaexpedition.com/en/gallery",
+      "text": "Gallery",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/news",
+      "targetUrl": "https://www.wildseaexpedition.com/en/news",
+      "text": "News",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/shop",
+      "targetUrl": "https://www.wildseaexpedition.com/shop",
+      "text": "Shop",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/cart#",
+      "targetUrl": "https://www.wildseaexpedition.com/cart",
+      "text": "Login Account",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/en/book-now",
+      "targetUrl": "https://www.wildseaexpedition.com/en/book-now",
+      "text": "Book now",
+      "context": "navigation",
+      "internal": true,
+      "resource": false
+    },
+    {
+      "url": "https://www.wildseaexpedition.com/impressum",
+      "targetUrl": "https://www.wildseaexpedition.com/impressum",
+      "text": "Impressum",
+      "context": "footer",
+      "internal": true,
+      "resource": false
+    }
+  ],
+  "files": [],
+  "warnings": [
+    "Nessun contenuto estratto: la pagina potrebbe richiedere JavaScript."
+  ]
+}

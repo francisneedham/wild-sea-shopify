@@ -1,0 +1,19 @@
+{
+ "id": "gid://shopify/Metaobject/650325033073",
+ "metaobject": {
+  "fields": [
+   {
+    "key": "season",
+    "value": "March–June / October"
+   },
+   {
+    "key": "booking_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Flat%20-%20register%20interest"
+   },
+   {
+    "key": "brochure_url",
+    "value": "mailto:fishing@wildseaexpedition.com?subject=Nubian%20Flat%20brochure%20request"
+   }
+  ]
+ }
+}

@@ -3,67 +3,717 @@
     "hero": {
       "type": "destination-hero",
       "settings": {
+        "image": "shopify://shop_images/wildsea-los-roques-09.webp",
+        "image_alt": "An angler wading with a permit on the Los Roques flats",
         "kicker": "Guided fishing expedition",
-        "tagline": "Beyond the flats.",
-        "intro": "Transparent flats, coral islands and a varied Caribbean fly fishery.",
-        "link_label": "Explore the fishing",
-        "link": "#the-fishing"
+        "tagline": "Caribbean flats.",
+        "intro": "Bonefish, permit and tarpon on the fly.\nSix full fishing days across more than 350 islands and cays.",
+        "button_label": "Book your fishing trip",
+        "scroll_label": "Explore the fishing",
+        "scroll_anchor": "the-fishing"
       }
     },
-    "highlights": {
-      "type": "destination-cards",
+    "nav": {
+      "type": "destination-nav",
       "settings": {
-        "anchor": "the-fishing",
-        "kicker": "The expedition",
-        "heading": "Explore the fishing.",
-        "intro": "Wade clear Caribbean flats for bonefish, permit and tarpon across the islands and cays of the Los Roques Archipelago."
+        "label": "Explore this fishing trip"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "link-1": {
+          "type": "link",
           "settings": {
-            "kicker": "The archipelago",
-            "heading": "A world of flats",
-            "text": "<p>Explore shallow flats and island edges on foot or with a guide, from Gran Roque across the archipelago.</p>"
+            "label": "The fishing",
+            "anchor": "the-fishing"
           }
         },
-        "card_2": {
-          "type": "card",
+        "link-2": {
+          "type": "link",
           "settings": {
-            "kicker": "The species",
-            "heading": "Beyond bonefish",
-            "text": "<p>Bonefish are the signature target; permit, tarpon, snook, jacks, barracuda and triggerfish add variety.</p>"
+            "label": "Seasons",
+            "anchor": "seasons"
           }
         },
-        "card_3": {
-          "type": "card",
+        "link-3": {
+          "type": "link",
           "settings": {
-            "kicker": "The window",
-            "heading": "Fish year-round",
-            "text": "<p>The legacy guide describes year-round fishing, with different windows favoring bonefish and larger tarpon.</p>"
+            "label": "Trip schedule",
+            "anchor": "trip-options"
+          }
+        },
+        "link-4": {
+          "type": "link",
+          "settings": {
+            "label": "Posada",
+            "anchor": "boats-camp"
+          }
+        },
+        "link-5": {
+          "type": "link",
+          "settings": {
+            "label": "Gallery",
+            "anchor": "trip-gallery"
+          }
+        },
+        "link-6": {
+          "type": "link",
+          "settings": {
+            "label": "Tackle",
+            "anchor": "equipment"
+          }
+        },
+        "link-7": {
+          "type": "link",
+          "settings": {
+            "label": "What’s included",
+            "anchor": "inclusions"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3"
+        "link-1",
+        "link-2",
+        "link-3",
+        "link-4",
+        "link-5",
+        "link-6",
+        "link-7"
+      ]
+    },
+    "fishing": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "the-fishing",
+        "background": "none",
+        "kicker": "Over 350 islands and cays",
+        "heading": "The essence of\nshallow-water\nfly fishing.",
+        "text": "<p>Los Roques offers more wading and stalking opportunities than almost any other saltwater destination. Some flats are vast, some are small “pancakes”, others are idyllic beach flats where bonefish hunt for crustaceans and baitfish.</p><p>Bonefish average 3–5 lb, and double figures are not unusual. Tarpon up to 100–120 lb are caught in growing numbers, and permit tail along the edges of the flats. A National Park since 1972, the archipelago has rested, and the fish act as if they have never seen a fly.</p>",
+        "image": "shopify://shop_images/wildsea-los-roques-03.webp",
+        "image_alt": "An angler kneeling in shallow water with a bonefish",
+        "caption": "Actual catches from our Los Roques trips. Fishing results vary.",
+        "reverse": false
+      },
+      "blocks": {
+        "point-1": {
+          "type": "point",
+          "settings": {
+            "icon": "fish",
+            "text": "Bonefish, permit & tarpon on the fly"
+          }
+        },
+        "point-2": {
+          "type": "point",
+          "settings": {
+            "icon": "users-round",
+            "text": "Hosted by a Wildsea guide"
+          }
+        },
+        "point-3": {
+          "type": "point",
+          "settings": {
+            "icon": "sun",
+            "text": "South of the hurricane track"
+          }
+        },
+        "point-4": {
+          "type": "button",
+          "settings": {
+            "label": "Plan my fishing trip",
+            "target": "booking",
+            "style": "dark",
+            "icon": "arrow-right"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2",
+        "point-3",
+        "point-4"
+      ]
+    },
+    "techniques": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "techniques",
+        "background": "sage",
+        "kicker": "What you’ll fish for",
+        "heading": "The traditional three. And more.",
+        "intro": "Ideal for avid anglers and novices alike. Chase numbers, or hunt one special fish.",
+        "strip_label": "Also in these waters",
+        "strip_text": "Snook · Horse-eye jack · Barracuda · Triggerfish · Sharks · Mackerel"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "heading": "Bonefish",
+            "kicker": "Flats & beach flats",
+            "text": "<p>Catch more bonefish than you can count, sight-fishing transparent turquoise flats over white coral sand.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "heading": "Permit & tarpon",
+            "kicker": "Specimen hunting",
+            "text": "<p>Permit cruise and tail with almost zero fishing pressure. Big tarpon roam the flats, and baby tarpon live in the mangrove lagoons.</p>"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "heading": "Parrotfish & triggerfish",
+            "kicker": "The new challenge",
+            "text": "<p>Coral-feeding parrotfish are as hard as permit on the fly. Triggerfish, snook, jacks and barracuda add variety.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "seasons": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "seasons",
+        "anchor": "seasons",
+        "background": "none",
+        "kicker": "Timing matters",
+        "heading": "Good all year round.",
+        "intro": "Fishing for all species is good year-round. The seasons shift the odds.",
+        "note": "At the far south of the Caribbean, Los Roques sits off the track of the hurricanes that hit other islands.",
+        "note_icon": "wind"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Cooler months",
+            "heading": "October — March",
+            "text": "<p>Often higher numbers of large tarpon. If the baitfish are in, big tarpon are there in any season.</p>"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Low water",
+            "heading": "March — September",
+            "text": "<p>The best bonefishing, in super-skinny water, with tailing triggerfish and parrotfish.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "options": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "options",
+        "anchor": "trip-options",
+        "background": "stone",
+        "kicker": "Trip schedule",
+        "heading": "Six days on the flats.",
+        "note": "Every trip is accompanied by a Wildsea host and guide. Pricing and confirmed departures are supplied personally.",
+        "note_subtle": true
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Hosted fly fishing week",
+            "heading": "Standard trip.",
+            "text": "<p>A ground team meets you in Caracas. An early, short flight takes you to Gran Roque, and a full day of fishing awaits as soon as you are ready.</p>",
+            "specs": "Fishing | 6 full guided days\nNights | 7 at the posada\nOn the water | Boat, driver & guide\nFlights | Caracas – Los Roques return",
+            "button_label": "Enquire about the standard trip",
+            "button_target": "booking"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "More time for bucket-list species",
+            "heading": "Extended stay.",
+            "text": "<p>Daily Caracas – Los Roques flights make a longer stay easy. Add days for permit, monster tarpon or that record triggerfish.</p>",
+            "specs": "Duration | On request\nFocus | Specimen hunting\nFlights | Daily connections\nPricing | Personal quotation",
+            "dark": true,
+            "button_label": "Build my extended stay",
+            "button_target": "booking"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "posada": {
+      "type": "destination-editorial",
+      "settings": {
+        "anchor": "boats-camp",
+        "background": "none",
+        "kicker": "Your base on Gran Roque",
+        "heading": "Posada Movida.\nSimple comfort,\nsteps from the water.",
+        "text": "<p>Gran Roque is a tiny village with no cars, pastel-painted buildings and sandy streets. Life moves slowly, and the atmosphere is friendly and laid-back.</p><p>Our preferred lodge, Posada Movida, blends simple comfort with extraordinary attention, exquisite food and refreshing drinks. Each room has air conditioning, a private bathroom and hot water.</p>",
+        "image": "shopify://shop_images/wildsea-los-roques-11.jpg",
+        "image_alt": "The entrance of Posada Movida on Gran Roque",
+        "caption": "Your posada, a few metres from the water’s edge.",
+        "reverse": false
+      },
+      "blocks": {
+        "spec-1": {
+          "type": "spec",
+          "settings": {
+            "label": "Rooms",
+            "value": "Air-conditioned, private bathroom"
+          }
+        },
+        "spec-2": {
+          "type": "spec",
+          "settings": {
+            "label": "Meals",
+            "value": "Full board, packed lunch when fishing"
+          }
+        },
+        "spec-3": {
+          "type": "spec",
+          "settings": {
+            "label": "Extras",
+            "value": "Laundry service and Wi-Fi"
+          }
+        },
+        "spec-4": {
+          "type": "spec",
+          "settings": {
+            "label": "Location",
+            "value": "Gran Roque village, by the water"
+          }
+        }
+      },
+      "block_order": [
+        "spec-1",
+        "spec-2",
+        "spec-3",
+        "spec-4"
+      ]
+    },
+    "park": {
+      "type": "destination-editorial",
+      "settings": {
+        "background": "none",
+        "flush_top": true,
+        "kicker": "A protected archipelago",
+        "heading": "Slow down.\nThe flats are\nwaiting.",
+        "text": "<p>Los Roques has some of the most breathtaking, unspoiled scenery in the Caribbean. More than 350 islands and cays rise from translucent water and coral beaches.</p><p>National Park protection since 1972 has kept the islands and reefs in their natural, pristine state.</p>",
+        "image": "shopify://shop_images/wildsea-los-roques-15.webp",
+        "image_alt": "Aerial view of Los Roques cays and reefs",
+        "caption": "A National Park since 1972, 80 miles from Caracas.",
+        "reverse": true
+      },
+      "blocks": {
+        "button-1": {
+          "type": "button",
+          "settings": {
+            "label": "Get the full trip details",
+            "target": "brochure",
+            "style": "text",
+            "icon": "download"
+          }
+        }
+      },
+      "block_order": [
+        "button-1"
+      ]
+    },
+    "gallery": {
+      "type": "destination-gallery",
+      "settings": {
+        "anchor": "trip-gallery",
+        "background": "sage",
+        "kicker": "Actual expedition photographs",
+        "heading": "This is why we go.",
+        "intro": "Fish, flats and posada life from our Los Roques trips.",
+        "all_label": "All photos",
+        "note": "Open any photograph to view it in full. Catch photographs show past experiences, not guaranteed results."
+      },
+      "blocks": {
+        "photo-1": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-09.webp",
+            "group": "Catches",
+            "caption": "A permit on the flats.",
+            "featured": true
+          }
+        },
+        "photo-2": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-01.webp",
+            "group": "Catches",
+            "caption": "A tarpon in shallow water.",
+            "featured": false
+          }
+        },
+        "photo-3": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-08.webp",
+            "group": "Catches",
+            "caption": "A big tarpon landed on the beach.",
+            "featured": false
+          }
+        },
+        "photo-4": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-19.webp",
+            "group": "Catches",
+            "caption": "Permit, the prize of the flats.",
+            "featured": false
+          }
+        },
+        "photo-5": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-07.webp",
+            "group": "Catches",
+            "caption": "A parrotfish on the fly.",
+            "featured": false
+          }
+        },
+        "photo-6": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-06.webp",
+            "group": "Catches",
+            "caption": "A triggerfish from the reef edge.",
+            "featured": false
+          }
+        },
+        "photo-7": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-05.webp",
+            "group": "Catches",
+            "caption": "A barracuda in the shallows.",
+            "featured": false
+          }
+        },
+        "photo-8": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-22.webp",
+            "group": "Catches",
+            "caption": "Tarpon from the mangroves.",
+            "featured": false
+          }
+        },
+        "photo-9": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-03.webp",
+            "group": "Catches",
+            "caption": "A bonefish from the flats.",
+            "featured": false
+          }
+        },
+        "photo-10": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-25.webp",
+            "group": "Catches",
+            "caption": "A double of jacks.",
+            "featured": false
+          }
+        },
+        "photo-11": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-02.webp",
+            "group": "The flats",
+            "caption": "The archipelago from above.",
+            "featured": false
+          }
+        },
+        "photo-12": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-17.webp",
+            "group": "The flats",
+            "caption": "Wading turquoise water.",
+            "featured": false
+          }
+        },
+        "photo-13": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-21.webp",
+            "group": "The flats",
+            "caption": "Working the edge of the reef.",
+            "featured": false
+          }
+        },
+        "photo-14": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-16.webp",
+            "group": "The flats",
+            "caption": "Sunset over Gran Roque.",
+            "featured": false
+          }
+        },
+        "photo-15": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-11.jpg",
+            "group": "Posada",
+            "caption": "Posada Movida.",
+            "featured": false
+          }
+        },
+        "photo-16": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-12.webp",
+            "group": "Posada",
+            "caption": "A posada bedroom.",
+            "featured": false
+          }
+        },
+        "photo-17": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/wildsea-los-roques-13.jpg",
+            "group": "Posada",
+            "caption": "The posada dining room.",
+            "featured": false
+          }
+        }
+      },
+      "block_order": [
+        "photo-1",
+        "photo-2",
+        "photo-3",
+        "photo-4",
+        "photo-5",
+        "photo-6",
+        "photo-7",
+        "photo-8",
+        "photo-9",
+        "photo-10",
+        "photo-11",
+        "photo-12",
+        "photo-13",
+        "photo-14",
+        "photo-15",
+        "photo-16",
+        "photo-17"
+      ]
+    },
+    "equipment": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "equipment",
+        "anchor": "equipment",
+        "background": "none",
+        "kicker": "Arrive with the right setup",
+        "heading": "Fly tackle for the flats.",
+        "intro": "Use saltwater rods and reels with 250 m+ of backing, tropical fly lines and only high-quality hooks and components.",
+        "callout_text": "Want help choosing your flies and tackle? Our guides can check your setup before you travel.",
+        "callout_link_label": "Explore the lure selection",
+        "callout_link": "shopify://collections/all",
+        "callout_button_label": "Request equipment checklist",
+        "callout_button_target": "brochure"
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Flats",
+            "heading": "Bonefish",
+            "specs": "Rod | #7–8\nLeader | 9 ft tapered 20 lb fluorocarbon\nTippet | 12–20 lb fluorocarbon\nFlies | Gotcha, Crazy Charlie, crabs · size 8–4"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Permit, trigger & parrotfish",
+            "heading": "Precision casting",
+            "specs": "Rod | #9–10\nTippet | 16–20 lb · parrotfish 25–30 lb\nFlies | Avalon Shrimp, Flexo Crab, EP Shrimp\nSizes | 6–2"
+          }
+        },
+        "card-3": {
+          "type": "card",
+          "settings": {
+            "kicker": "Tarpon & snook",
+            "heading": "Heavy flats",
+            "specs": "Rod | #11–12\nBaby tarpon | 50–60 lb fluorocarbon, 70 lb butt\nBig tarpon | 80–100 lb fluorocarbon\nFlies | Black Death, Deceivers, Tarpon Slider 2/0–4/0"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2",
+        "card-3"
+      ]
+    },
+    "inclusions": {
+      "type": "destination-cards",
+      "settings": {
+        "style": "inclusions",
+        "anchor": "inclusions",
+        "background": "stone",
+        "kicker": "Know what you’re booking",
+        "heading": "The package, clearly.",
+        "note": "We arrange all extra services. Their prices vary slightly, so they are quoted at the time of booking."
+      },
+      "blocks": {
+        "card-1": {
+          "type": "card",
+          "settings": {
+            "kicker": "Services during the trip",
+            "heading": "Included in the trip",
+            "list": "Meet and greet in Caracas, domestic airport assistance\nDomestic flights Caracas – Los Roques – Caracas\nSix days of guided fishing with boat, driver and guide\nSeven nights at the posada, air-conditioned room\nAll meals, snacks and non-alcoholic drinks\nLaundry and Wi-Fi",
+            "list_icon": "check"
+          }
+        },
+        "card-2": {
+          "type": "card",
+          "settings": {
+            "kicker": "Quoted separately",
+            "heading": "Plan for these extras",
+            "list": "International flights\nCaracas airport hotel night if needed\nMeals in Caracas and bar drinks\nMarine park fee and fishing licence, paid on arrival\nTips and personal expenses",
+            "list_icon": "plus"
+          }
+        }
+      },
+      "block_order": [
+        "card-1",
+        "card-2"
+      ]
+    },
+    "faq": {
+      "type": "destination-faq",
+      "settings": {
+        "kicker": "From first enquiry to first cast",
+        "heading": "Plan your trip with our team."
+      },
+      "blocks": {
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "question": "How do I get to Los Roques?",
+            "answer": "<p>Fly to Caracas. Our ground team helps with the terminal change to your flight to Los Roques, or a hotel transfer depending on the schedule. A charter or domestic flight takes you to Gran Roque in the early morning.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need a visa?",
+            "answer": "<p>Many nationalities do not need a visa for Venezuela. Check the current requirements for your passport before travelling.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "question": "Do I need vaccinations?",
+            "answer": "<p>No vaccinations are required for a trip to Los Roques.</p>"
+          }
+        },
+        "question-4": {
+          "type": "question",
+          "settings": {
+            "question": "Is travelling via Caracas safe?",
+            "answer": "<p>Travel through Caracas has improved a lot in recent years, and our ground assistance welcomes you on arrival. Confirm current travel advice before travelling.</p>"
+          }
+        },
+        "question-5": {
+          "type": "question",
+          "settings": {
+            "question": "Are catches and fishing spots guaranteed?",
+            "answer": "<p>No. Fishing depends on wind, sea conditions, currents and fish activity. Our guides adjust the daily plan around the conditions. Gallery photographs show past experiences, not guaranteed results.</p>"
+          }
+        },
+        "question-6": {
+          "type": "question",
+          "settings": {
+            "question": "How are dates and prices confirmed?",
+            "answer": "<p>Send a booking enquiry with your preferred window. Our team personally confirms departures, space, pricing and terms before anything is booked.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question-1",
+        "question-2",
+        "question-3",
+        "question-4",
+        "question-5",
+        "question-6"
       ]
     },
     "enquiry": {
       "type": "destination-cta",
       "settings": {
-        "kicker": "Get in touch",
-        "heading": "Plan your next trip.",
-        "text": "Tell us your preferred window. Our team will confirm current departures and arrangements.",
-        "link_label": "Enquire about Los Roques",
-        "link": "mailto:fishing@wildseaexpedition.com?subject=Los%20Roques%20expedition"
+        "kicker": "Your next fishing story",
+        "heading": "Make Los Roques\nyour next cast.",
+        "text": "Tell us which fish you dream of. We’ll help shape the trip.",
+        "primary_label": "Book your fishing trip",
+        "secondary_label": "Request the brochure"
+      }
+    },
+    "news": {
+      "type": "home-news",
+      "settings": {
+        "kicker": "Reports from the flats",
+        "heading": "Latest news.",
+        "link": "shopify://blogs/news",
+        "link_label": "All news",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "story-1": {
+          "type": "story",
+          "settings": {
+            "article": "news/los-roques-trip-with-my-best-friend"
+          }
+        }
+      },
+      "block_order": [
+        "story-1"
+      ]
+    },
+    "booking": {
+      "type": "destination-booking-bar",
+      "settings": {
+        "title": "Los Roques · Fly fishing",
+        "summary": "6 fishing days · 7 nights · Hosted trip",
+        "brochure_label": "Brochure",
+        "book_label": "Book now"
       }
     }
   },
   "order": [
     "hero",
-    "highlights",
-    "enquiry"
+    "nav",
+    "fishing",
+    "techniques",
+    "seasons",
+    "options",
+    "posada",
+    "park",
+    "gallery",
+    "equipment",
+    "inclusions",
+    "faq",
+    "enquiry",
+    "news",
+    "booking"
   ]
 }

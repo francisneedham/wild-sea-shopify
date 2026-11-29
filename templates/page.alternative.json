@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "destination-listing-split",
+      "settings": {
+        "kicker": "Find your frontier",
+        "heading": "Two ways to fish the wild.",
+        "intro": "Choose your water first. Conventional popping and jigging on bluewater reefs, or fly fishing on remote flats."
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
